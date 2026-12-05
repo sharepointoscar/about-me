@@ -10,7 +10,7 @@ window.CAREER_DATA = {
     headline: "Hands-On Executive & Multi-Cloud Practitioner · Author · Alpine Skier · Exotic Car Enthusiast",
     subheadline:
       "34+ years as a seasoned senior-level hands-on executive and practitioner — bridging boardroom strategy with deployable cloud, security, and Agentic AI architecture, fueled by Lake Tahoe powder days and gated-manual exotics.",
-    location: "Lafayette, CA · Lake Tahoe, CA",
+    location: "California",
     languages: "English · Español (Native)",
     yearsSpan: "1992 — 2026",
     yearsCount: 34,
