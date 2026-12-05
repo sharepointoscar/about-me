@@ -10,7 +10,8 @@
     activeEraIndex: data.eras.length - 1, // Start on current HashiCorp/IBM era
     showAllEras: false,
     activePillarIndex: 0,
-    activeImpactFilter: "all"
+    activeImpactFilter: "all",
+    activeNoteFilter: "all"
   };
 
   const $ = (sel) => document.querySelector(sel);
@@ -456,6 +457,49 @@
   }
 
   /* ---------- Beyond the Terminal Gallery & Lightbox ---------- */
+  function renderCredentials() {
+    const el = $("#credPills");
+    if (!el || !data.credentials) return;
+    el.innerHTML = data.credentials
+      .map((c) => `<span class="cred-pill">${c}</span>`)
+      .join("");
+  }
+
+  function renderFieldNotes() {
+    const grid = $("#notesGrid");
+    if (!grid || !data.fieldNotes) return;
+    const items =
+      state.activeNoteFilter === "all"
+        ? data.fieldNotes
+        : data.fieldNotes.filter((n) => n.category === state.activeNoteFilter);
+
+    grid.innerHTML = items
+      .map(
+        (n) => `
+      <a href="${n.link}" target="_blank" rel="noopener noreferrer" class="note-card">
+        <div class="note-meta">
+          <span class="note-platform is-${n.category}">${n.platform}</span>
+          <span class="note-date">${n.date}</span>
+        </div>
+        <h4>${n.title}</h4>
+        <p class="note-quote">“${n.quote}”</p>
+        <span class="note-cta">View Original Post ↗</span>
+      </a>`
+      )
+      .join("");
+  }
+
+  function initNoteFilters() {
+    $$("#notesFilters .filter-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        $$("#notesFilters .filter-pill").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.activeNoteFilter = btn.dataset.noteFilter;
+        renderFieldNotes();
+      });
+    });
+  }
+
   function renderGallery() {
     $("#personalGallery").innerHTML = data.personalGallery
       .map(
@@ -538,7 +582,10 @@
   initImpactFilters();
   renderBooksAndOss();
   renderEnterprises();
+  renderCredentials();
   renderGallery();
+  renderFieldNotes();
+  initNoteFilters();
   initLightbox();
   initControls();
 })();
