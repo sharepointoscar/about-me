@@ -7,9 +7,9 @@ window.CAREER_DATA = {
   profile: {
     name: "Oscar Medina",
     handles: "@DevOpsOscar · @sharepointoscar",
-    headline: "Technical Field Strategy Director · Multi-Cloud & Agentic AI Architect · Author & Speaker",
+    headline: "Hands-On Executive & Multi-Cloud Practitioner · Author · Alpine Skier · Exotic Car Enthusiast",
     subheadline:
-      "34+ years bridging boardroom strategy and hands-on engineering — from art school and dot-com UNIX startups to Microsoft, AWS, and HashiCorp (an IBM Company).",
+      "34+ years as a seasoned senior-level hands-on executive and practitioner — bridging boardroom strategy with deployable cloud, security, and Agentic AI architecture, fueled by Lake Tahoe powder days and gated-manual exotics.",
     location: "Lafayette, CA · Lake Tahoe, CA",
     languages: "English · Español (Native)",
     yearsSpan: "1992 — 2026",
@@ -66,12 +66,12 @@ window.CAREER_DATA = {
   bios: {
     executive: {
       label: "Executive & Strategy",
-      tag: "Boardroom · GTM · Alliances",
-      title: "Bridging Strategic Vision and Deployable Reality",
+      tag: "Hands-On Executive · GTM · Alliances",
+      title: "Seasoned Hands-On Executive & Multi-Cloud Practitioner",
       paragraphs: [
-        "Oscar Medina is a Technical Field Strategy Director, Multi-Cloud Strategist, Author, and Speaker with more than 34 years of experience driving cloud transformation, ecosystem partnerships, and go-to-market (GTM) innovation across AWS, Microsoft Azure, and Google Cloud.",
-        "Today at HashiCorp (an IBM Company), Oscar leads strategic cloud alliance initiatives — creating field-ready validated patterns, executive roundtables, and hands-on workshops spanning AWS & Azure Landing Zones and emerging security architectures for Agentic AI and Non-Human Identities (NHIs) with HashiCorp Vault, SPIFFE, and IBM Verify.",
-        "Previously a Senior Cloud Architect and GenAI/DevOps Leader at Amazon Web Services (AWS ProServe Experts Services), Developer Advocate at CloudBees, Consultant at Microsoft Consulting Services, advisor at EY and PwC, and founder of his own consulting firm, Oscar has guided 25+ Fortune 500 enterprises and high-growth startups from executive alignment all the way to resilient production systems."
+        "Oscar Medina is a seasoned senior-level hands-on executive, Technical Field Strategy Director, Author, and Speaker with more than 34 years of experience driving cloud transformation, strategic ecosystem partnerships, and go-to-market (GTM) innovation across AWS, Microsoft Azure, and Google Cloud.",
+        "Today at HashiCorp (an IBM Company), Oscar leads multi-cloud alliance strategy while staying deep in the code — building field-ready validated patterns, moderating C-suite roundtables, and delivering hands-on workshops spanning AWS & Azure Landing Zones and Agentic AI / Non-Human Identity (NHI) security with HashiCorp Vault, SPIFFE, and IBM Verify.",
+        "Previously a Senior Cloud Architect and GenAI/DevOps Leader at Amazon Web Services (AWS ProServe Experts Services), Developer Advocate at CloudBees, Consultant at Microsoft Consulting Services, advisor at EY and PwC, and founder of his own consulting firm, Oscar has guided 25+ Fortune 500 enterprises from boardroom alignment to resilient production systems. Off the clock, he lives by the motto 'using tech to support my lifestyle' — spending winters skiing Lake Tahoe, summers paddleboarding, and enjoying motorsport and exotic cars."
       ]
     },
     builder: {
@@ -89,8 +89,8 @@ window.CAREER_DATA = {
       tag: "Conferences · Podcasts · Panels",
       title: "Ready-to-Use Third-Person Speaker Introduction",
       paragraphs: [
-        "Oscar Medina (@DevOpsOscar) is a Technical Field Strategy Director and Forward Deployed Engineer at HashiCorp, an IBM Company, with over 34 years of experience spanning software engineering, enterprise cloud architecture, DevOps, and Agentic AI security across AWS, Azure, and Google Cloud.",
-        "A former AWS Senior Cloud Architect, CloudBees Developer Advocate, Microsoft Consultant, and consulting firm founder, Oscar is the author of multiple books including DevOps for SharePoint (Apress) and contributing author to GitOps and Kubernetes (Manning). He created the official AWS EKS Blueprints for Terraform workshop (91+ global deliveries, 4.7 CSAT) and speaks internationally in both English and Spanish at events including DevOps World, KubeCon/CDF Summit China, IDC Executive Roundtables, and HashiCorp/AWS Immersion Days."
+        "Oscar Medina (@DevOpsOscar) is a seasoned hands-on executive, Technical Field Strategy Director, and Forward Deployed Engineer at HashiCorp, an IBM Company, with over 34 years of experience spanning software engineering, enterprise cloud architecture, DevOps, and Agentic AI security across AWS, Azure, and Google Cloud.",
+        "A former AWS Senior Cloud Architect, CloudBees Developer Advocate, Microsoft Consultant, and consulting firm founder, Oscar is the author of multiple books including DevOps for SharePoint (Apress) and contributing author to GitOps and Kubernetes (Manning). He created the official AWS EKS Blueprints for Terraform workshop (91+ global deliveries, 4.7 CSAT) and speaks internationally in English and Spanish. Outside the terminal, you'll find him chasing powder on Lake Tahoe slopes, paddleboarding in the summer, or behind the wheel of a gated-manual exotic."
       ]
     },
     linkedin: {
@@ -98,9 +98,9 @@ window.CAREER_DATA = {
       tag: "Profile-Ready Summary",
       title: "First-Person Narrative for LinkedIn & Advisory Profiles",
       paragraphs: [
-        "HELO — I'm Oscar. For 34+ years I've lived at the bridge between executive strategy and hands-on engineering.",
-        "I started in art and digital design in San Francisco, taught myself to code during the dot-com era, built a consulting firm serving Fortune 500 enterprises, wrote four technical books, championed open-source Kubernetes CI/CD at CloudBees, and spent nearly five years at AWS leading large-scale EKS, Terraform, and Generative AI initiatives — including authoring the official EKS Blueprints for Terraform workshop (91 global sessions, 4.7 CSAT).",
-        "Today at HashiCorp (an IBM Company), I drive multi-cloud alliance strategy across AWS, Azure, and GCP — focusing on platform engineering, HCP Landing Zones, and securing Agentic AI & Non-Human Identities with Vault, SPIFFE, mTLS, and IBM Verify. Whether I'm moderating a C-suite roundtable, architecting a multi-region cloud foundation, or running a live bilingual workshop in English or Spanish, my mission is the same: challenge the status quo and turn complex technology into practical, secure outcomes."
+        "HELO — I'm Oscar. For 34+ years I've operated as a hands-on senior executive and practitioner, bridging boardroom strategy with real, deployable engineering.",
+        "I started in art and digital design in San Francisco, taught myself to code during the dot-com era, founded a consulting firm serving 25+ Fortune 500 enterprises, authored four technical books, championed open-source Kubernetes CI/CD at CloudBees, and spent nearly five years at AWS leading large-scale EKS, Terraform, and Generative AI initiatives — including authoring the official EKS Blueprints for Terraform workshop (91 global sessions, 4.7 CSAT).",
+        "Today at HashiCorp (an IBM Company), I drive multi-cloud alliance strategy across AWS, Azure, and GCP — focusing on platform engineering, HCP Landing Zones, and securing Agentic AI & Non-Human Identities with Vault, SPIFFE, mTLS, and IBM Verify. When I step away from architecture diagrams and terminals, I'm all about the outdoors — skiing all winter out of our Lake Tahoe home, SUPing in the summer, and indulging a lifelong passion for exotic cars and motorsport."
       ]
     }
   },
@@ -466,32 +466,46 @@ window.CAREER_DATA = {
 
   personalGallery: [
     {
-      image: "assets/images/porsche-gt4.jpg",
-      tag: "Motorsport & Heritage",
-      title: "Porsche GT4 — Pedro Rodríguez #2 Livery",
+      image: "assets/images/skiing-chute.jpg",
+      tag: "Alpine Skiing · Primary Passion",
+      title: "Chasing Steep Lines & Bluebird Powder",
       caption:
-        "Custom Gulf racing livery honoring iconic Mexican Porsche driver Pedro Rodríguez, who passed in 1971 — the year Oscar was born."
+        "Self-proclaimed skibum spending most of the winter season out of our Lake Tahoe home — where high-altitude focus meets pure mountain flow."
     },
     {
-      image: "assets/images/audi-r8-jenknsx.jpg",
-      tag: "Builder DNA",
-      title: "The JENKNSX Plate",
+      image: "assets/images/skiing-steeze.jpg",
+      tag: "Sierra Winter",
+      title: "Working on the Steeze",
       caption:
-        "When you're all-in on cloud-native CI/CD and gated-manual exotics — yes, that's a real California JENKNSX vanity plate."
+        "From steep chutes to Sierra air — skiing isn't just a weekend hobby, it's the rhythm that recharges every big engineering push."
     },
     {
       image: "assets/images/tahoe-sup.jpg",
-      tag: "Lake Tahoe",
-      title: "Winter Skibum · Summer SUPer",
+      tag: "Outdoors · Summer Tahoe",
+      title: "Lake Tahoe Stand-Up Paddleboarding",
       caption:
-        "When not architecting clouds in Lafayette, CA, Oscar spends winters carving snow and summers paddleboarding on Lake Tahoe."
+        "When the snow melts, the skis swap for a paddleboard on glassy Tahoe water — year-round outdoor adventure with family and our puppy Ginger."
     },
     {
-      image: "assets/images/ginger-tahoe.jpg",
-      tag: "Home Crew",
-      title: "Life in the East Bay with Family & Ginger",
+      image: "assets/images/porsche-gt4.jpg",
+      tag: "Exotic Cars & Motorsport",
+      title: "Porsche GT4 — Pedro Rodríguez #2 Livery",
       caption:
-        "Married to a UCSF research scientist & professor (met at a salsa club!), proud dad of a college daughter, and co-captain to Ginger."
+        "Custom Gulf racing livery paying homage to iconic Mexican Porsche driver Pedro Rodríguez, who passed in 1971 — the year Oscar was born."
+    },
+    {
+      image: "assets/images/audi-r8-jenknsx.jpg",
+      tag: "Exotic Cars · Builder DNA",
+      title: "The JENKNSX Audi R8",
+      caption:
+        "When cloud-native DevOps meets V8/V10 exotic car culture — yes, that's a real California JENKNSX vanity plate."
+    },
+    {
+      image: "assets/images/gated-manual.jpg",
+      tag: "Mechanical Craft",
+      title: "The Art of the Gated Manual",
+      caption:
+        "Three pedals, mechanical precision, and zero shortcuts — the same appreciation for craft that drives 34 years of hands-on architecture."
     }
   ]
 };

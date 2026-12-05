@@ -1289,8 +1289,25 @@ h2 {
 /* Beyond the Terminal Gallery */
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
+}
+
+.family-strip {
+  margin-top: 20px;
+  padding: 20px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.family-copy p {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  max-width: 780px;
 }
 
 .gallery-card {
