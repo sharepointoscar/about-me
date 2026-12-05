@@ -2,7 +2,7 @@
 
 An interactive "About Me" bio and 34-year career infographic (1992–2026) hosted on GitHub Pages.
 
-- **Live Site:** https://www.devopsoscar.dev/about-me/ (also served via GitHub Pages for `sharepointoscar/about-me`)
+- **Live Site:** https://sharepointoscar.github.io/about-me/
 - **LinkedIn:** https://www.linkedin.com/in/oscarmedina/
 - **Credly:** https://www.credly.com/users/devopsoscar
 
