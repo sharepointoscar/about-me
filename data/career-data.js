@@ -227,12 +227,13 @@ window.CAREER_DATA = {
       svgX: 920,
       svgY: 66,
       roles: [
-        "Technical Field Strategy Director | Forward Deployed Engineer — HashiCorp, an IBM Company (Apr 2025 – Present)"
+        "Technical Field Strategy Director | Forward Deployed Engineer — HashiCorp, an IBM Company (Apr 2025 – Present)",
+        "Continuous Delivery Foundation (CDF) Ambassador (2020–Present) · AWS Certified AI Practitioner (2025–2028)"
       ],
       highlights: [
-        "Created and delivered the Agentic Runtime Security on AWS Workshop with AWS, Product, Marketing & R&D — uniting HashiCorp Vault (SPIFFE, mTLS, JIT dynamic credentials) with IBM Verify (OAuth 2.0 & CIBA consent flows) for autonomous AI agents.",
-        "Authored the AWS Landing Zones with HCP as Control Plane Validated Pattern, the Azure Landing Zones with HCP L300 Workshop (AVM), and GCP Vault/Consul reference architectures.",
-        "Co-authored HashiCorp blogs on Serverless AI Agents (Strands + MCP + HCP Vault) and Langflow/Prisma AIRS on EKS, and moderated an IDC Executive Roundtable with IBM on governing machine identities."
+        "Created and delivered the Agentic Runtime Security on AWS Workshop with AWS, Product, Marketing & R&D — uniting HashiCorp Vault (SPIFFE, mTLS, JIT dynamic credentials, Agent Registry, RAR) with IBM Verify (OAuth 2.0 & CIBA). Delivered globally at IBM TechXchange 2026 and doubled venue capacity in Singapore.",
+        "Published 'Agentic Runtime Security on Azure: A Vision Shaped by the Microsoft Ignite Announcements', authored the AWS Landing Zones with HCP Validated Pattern, built the Azure Landing Zones L300 Workshop (AVM), and created GCP Vault/Consul reference architectures.",
+        "Co-authored HashiCorp blogs on Serverless AI Agents (Strands + MCP + HCP Vault) and Langflow/Prisma AIRS on EKS, and co-hosted the IDC & AWS Virtual Roundtable 'Day 2 on AWS' on governing machine identities."
       ],
       stack: ["HashiCorp Vault", "SPIFFE / SPIRE", "HCP Terraform", "IBM Verify (CIBA)", "Agentic AI / MCP", "AWS / Azure / GCP", "Sentinel"]
     }
@@ -300,23 +301,23 @@ window.CAREER_DATA = {
       category: "agentic",
       badge: "Agentic AI & Security",
       year: "2025–2026",
-      title: "Agentic Runtime Security on AWS Workshop",
-      metric: "Vault + SPIFFE + IBM Verify CIBA",
+      title: "Agentic Runtime Security Workshops — Global Field Traction",
+      metric: "IBM TechXchange · 2x Capacity in Singapore",
       description:
-        "Flagship joint GTM program with AWS, Product, Marketing & R&D demonstrating runtime least-privilege security, mTLS/SPIFFE machine identity, JIT credential brokering, and CIBA human-in-the-loop consent for autonomous AI agents.",
-      link: "https://www.hashicorp.com/en/blog/deploying-serverless-ai-agents-on-aws-with-terraform-and-securing-them-with-hcp-vault",
-      linkLabel: "Read HashiCorp AI Agents Blog"
+        "Flagship joint GTM workshop uniting HashiCorp Vault (SPIFFE, mTLS, JIT credentials, Agent Registry, RAR) with IBM Verify (OAuth 2.0 & CIBA). Delivered live at IBM TechXchange 2026 and doubled venue capacity in Singapore.",
+      link: "https://www.linkedin.com/feed/update/urn:li:activity:7520877216075788288/",
+      linkLabel: "Read IBM TechXchange Update"
     },
     {
       category: "agentic",
-      badge: "Executive Thought Leadership",
-      year: "2025–2026",
-      title: "IDC Executive Roundtable & Multi-Agent Security Guides",
-      metric: "C-Suite & Architect Reach",
+      badge: "Multi-Cloud AI Thought Leadership",
+      year: "2026",
+      title: "Agentic Runtime Security on Azure (Microsoft Ignite) & IDC Roundtable",
+      metric: "LinkedIn Pulse · IDC & AWS Day 2",
       description:
-        "Moderated IDC VRT Executive Roundtable with IBM on Day 2 governance and machine identities in agentic applications; co-authored HashiCorp technical guides on Strands/MCP serverless agents and Langflow + Vault + Prisma AIRS on EKS.",
-      link: "https://www.hashicorp.com/en/blog",
-      linkLabel: "Explore HashiCorp Publications"
+        "Published 'Agentic Runtime Security on Azure: A Vision Shaped by the Microsoft Ignite Announcements', co-hosted the IDC & AWS 'Day 2 on AWS' executive roundtable, and co-authored HashiCorp guides on Strands/MCP serverless agents.",
+      link: "https://www.linkedin.com/pulse/agentic-runtime-security-azure-vision-shaped-microsoft-oscar-medina-oxx2c/",
+      linkLabel: "Read LinkedIn Article"
     },
     {
       category: "cloud",
@@ -506,6 +507,98 @@ window.CAREER_DATA = {
       title: "The Art of the Gated Manual",
       caption:
         "Three pedals, mechanical precision, and zero shortcuts — the same appreciation for craft that drives 34 years of hands-on architecture."
+    }
+  ],
+
+  credentials: [
+    "HashiCorp AWS ISV Ambassador #047",
+    "AWS Certified AI Practitioner (2025–2028)",
+    "Continuous Delivery Foundation (CDF) Ambassador",
+    "AWS Knowledge: Amazon EKS",
+    "HashiCorp Terraform Associate"
+  ],
+
+  fieldNotes: [
+    {
+      category: "linkedin",
+      platform: "LinkedIn · Article",
+      date: "Nov 2026",
+      title: "Agentic Runtime Security on Azure (Microsoft Ignite)",
+      quote:
+        "Translating our AWS + HashiCorp Vault Agentic Runtime Security workshop into five multi-cloud patterns for Azure following Microsoft Ignite.",
+      link: "https://www.linkedin.com/pulse/agentic-runtime-security-azure-vision-shaped-microsoft-oscar-medina-oxx2c/"
+    },
+    {
+      category: "linkedin",
+      platform: "LinkedIn · Field Note",
+      date: "Nov 2026",
+      title: "Runtime Visibility Is the Other Half of Agent Security",
+      quote:
+        "Issuing credentials safely is only half of the agent security story. The other half is seeing how agents use those credentials across tools and data.",
+      link: "https://www.linkedin.com/feed/update/urn:li:activity:7527444242789675008/"
+    },
+    {
+      category: "linkedin",
+      platform: "LinkedIn · Global Momentum",
+      date: "Nov 2026",
+      title: "Double Capacity in Singapore & Live at IBM TechXchange",
+      quote:
+        "Watching the Agentic Runtime Security workshop take on a life of its own — delivered at IBM TechXchange 2026 and doubling venue capacity in Singapore.",
+      link: "https://www.linkedin.com/feed/update/urn:li:activity:7527433926471094272/"
+    },
+    {
+      category: "skiing",
+      platform: "X · @DevOpsOscar",
+      date: "Nov 25, 2026",
+      title: "51.1 MPH at Alpine Meadows",
+      quote:
+        "51.1 mph and I still got outrun by the cute Alpine Meadows dog 🐶 #ski #skiing #AlpineMeadows #tahoe",
+      link: "https://x.com/DevOpsOscar/status/2125766760620245107"
+    },
+    {
+      category: "skiing",
+      platform: "X · @DevOpsOscar",
+      date: "Nov 26, 2026",
+      title: "Ultimate Lake Tahoe Win",
+      quote:
+        "Day 6 — Walking in the door to the smell of Thanksgiving dinner after a ski day is the ultimate win 🎊 #ski #skiing #LakeTahoe",
+      link: "https://x.com/DevOpsOscar/status/2126144832917893292"
+    },
+    {
+      category: "skiing",
+      platform: "X · @DevOpsOscar",
+      date: "Jan 18, 2023",
+      title: "Skiing Meets Kubernetes Demos",
+      quote:
+        "When you love #skiing so much, any demos include #ski pictures. #kubernetes #devops #developerlife",
+      link: "https://x.com/DevOpsOscar/status/1615846624642895876"
+    },
+    {
+      category: "exotics",
+      platform: "X · @DevOpsOscar",
+      date: "Aug 12, 2021",
+      title: "Pedro Rodríguez #2 GT4 Tribute ('71)",
+      quote:
+        "I’m honoring the legendary Mexican #porsche race car driver Pedro Rodriguez 50 years after he passed. Pedro died in '71 and I was born in '71, both of us from Mexico 🇲🇽",
+      link: "https://x.com/DevOpsOscar/status/1425987521360498692"
+    },
+    {
+      category: "exotics",
+      platform: "X · @DevOpsOscar",
+      date: "Jun 10, 2024",
+      title: "Porsche 911 GTS (991.2) Coastal Drive",
+      quote:
+        "Had a great time on this collab with @burgessdryan — I'm ready for the next drive along coastal roads! @Porsche #911GTS #991.2 #FastCars",
+      link: "https://x.com/DevOpsOscar/status/1800254575259324739"
+    },
+    {
+      category: "exotics",
+      platform: "X · @DevOpsOscar",
+      date: "Oct 30, 2023",
+      title: "Ginger Loves the 911 GTS Too",
+      quote:
+        "Even red lights are fun when riding the 911 GTS. Still breaking it in at only 6,500 miles! 🚀 Ginger loves fast cars too 🐶",
+      link: "https://x.com/DevOpsOscar/status/1719023974007603695"
     }
   ]
 };
