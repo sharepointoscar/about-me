@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oscar Medina (@DevOpsOscar) — 34-Year Career Bio &amp; Interactive Infographic</title>
+  <meta name="description" content="34+ years bridging boardroom strategy and hands-on engineering — Technical Field Strategy Director at HashiCorp (an IBM Company), former AWS Sr. Cloud Architect, CloudBees Developer Advocate, Microsoft Consultant, Author &amp; Speaker." />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Oscar Medina — 34-Year Career Bio &amp; Interactive Infographic" />
+  <meta property="og:description" content="From Art School &amp; Dot-Com UNIX Startups to Microsoft, AWS, and HashiCorp (IBM). Interactive 34-year career arc, mastery radar, books, workshops &amp; Agentic AI security." />
+  <meta property="og:image" content="assets/images/oscar-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@DevOpsOscar" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Mesh -->
+  <div class="bg-mesh" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">OSCAR MEDINA</span>
+        <span class="brand-tag">1992–2026</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#bio">Bio</a>
+        <a href="#timeline">34-Year Arc</a>
+        <a href="#mastery">Mastery</a>
+        <a href="#impact">Impact</a>
+        <a href="#publications">Books &amp; OSS</a>
+        <a href="#beyond">Beyond Tech</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Dark / Light Theme">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <button id="printBtn" class="btn btn-sm btn-outline" type="button" title="Print or Save as PDF">
+          <span>Export PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="helo-pill" title="HELO — the classic SMTP greeting Oscar uses to introduce himself">
+            <span class="mono">HELO</span>
+            <span class="pill-sep">·</span>
+            <span>34+ YEARS IN TECH</span>
+            <span class="pill-sep">·</span>
+            <span>EN / ES</span>
+          </div>
+
+          <h1 class="hero-title">
+            Oscar Medina
+            <span class="hero-accent">Bridging Boardroom Vision &amp; Hands-On Cloud Craft</span>
+          </h1>
+
+          <p class="hero-lead" id="heroSubheadline"></p>
+
+          <div class="hero-meta">
+            <span class="meta-chip"><strong>Now:</strong> Technical Field Strategy Director · HashiCorp (IBM)</span>
+            <span class="meta-chip"><strong>Base:</strong> Lafayette &amp; Lake Tahoe, CA</span>
+            <span class="meta-chip"><strong>Focus:</strong> Multi-Cloud · IaC · Agentic AI &amp; NHI Security</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#timeline" class="btn btn-primary">Explore 34-Year Infographic ↓</a>
+            <button id="heroCopyBioBtn" class="btn btn-secondary" type="button">Copy Speaker Bio</button>
+            <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
+            <a href="https://github.com/sharepointoscar" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-card">
+            <div class="portrait-ring">
+              <img src="assets/images/oscar-portrait.jpg" alt="Oscar Medina holding a HashiCorp coffee mug" class="portrait-img" />
+            </div>
+            <div class="portrait-terminal">
+              <div class="term-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <code class="mono"><span class="term-prompt">$</span> whoami</code>
+              <code class="mono term-out">oscar.medina <span class="term-dim"># @DevOpsOscar</span></code>
+              <code class="mono"><span class="term-prompt">$</span> uptime --career</code>
+              <code class="mono term-out">34 yrs · 3 clouds · 4 books · 91 workshops</code>
+            </div>
+            <div class="portrait-links">
+              <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer">Credly Badges ↗</a>
+              <a href="https://www.devopsoscar.dev" target="_blank" rel="noopener noreferrer">devopsoscar.dev ↗</a>
+              <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">@DevOpsOscar ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI IMPACT STRIP -->
+      <div class="container">
+        <div class="kpi-strip" id="kpiStrip" aria-label="Career impact highlights"></div>
+      </div>
+    </section>
+
+    <!-- BIO STUDIO SECTION -->
+    <section id="bio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow mono">01 // ABOUT ME</span>
+          <h2>One Career, Four Perspectives</h2>
+          <p class="section-sub">Switch lenses depending on how we're connecting — executive briefing, architecture deep dive, conference stage, or LinkedIn.</p>
+        </div>
+
+        <div class="bio-studio card">
+          <div class="bio-toolbar">
+            <div class="bio-tabs" id="bioTabs" role="tablist" aria-label="Bio perspectives"></div>
+            <button id="copyBioBtn" class="btn btn-sm btn-outline" type="button">
+              <span id="copyBioLabel">Copy Active Bio</span>
+            </button>
+          </div>
+          <div class="bio-body" id="bioBody" role="tabpanel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 34-YEAR CAREER ARC INFOGRAPHIC -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow mono">02 // INTERACTIVE INFOGRAPHIC · 1992 — 2026</span>
+          <h2>The 34-Year Career Arc</h2>
+          <p class="section-sub">Click any milestone along the arc to explore each chapter — from San Francisco art school and dot-com UNIX startups to hyperscaler cloud architecture and Agentic AI security.</p>
+        </div>
+
+        <div class="infographic-shell card">
+          <!-- Era Filter Pills -->
+          <div class="era-pills" id="eraPills" role="tablist" aria-label="Career eras"></div>
+
+          <!-- Interactive SVG Career Trajectory -->
+          <div class="svg-stage" aria-label="Interactive 34-year career trajectory diagram">
+            <svg id="careerArcSvg" viewBox="0 0 1020 300" role="img" aria-labelledby="arcTitle">
+              <title id="arcTitle">Oscar Medina 34-Year Career Trajectory (1992–2026)</title>
+              <defs>
+                <linearGradient id="arcGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#f4c95d" />
+                  <stop offset="22%" stop-color="#ff8c42" />
+                  <stop offset="45%" stop-color="#00b4d8" />
+                  <stop offset="65%" stop-color="#38d9a9" />
+                  <stop offset="82%" stop-color="#ff9f1c" />
+                  <stop offset="100%" stop-color="#7c5cff" />
+                </linearGradient>
+                <linearGradient id="arcAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#00b4d8" stop-opacity="0.22" />
+                  <stop offset="100%" stop-color="#00b4d8" stop-opacity="0.0" />
+                </linearGradient>
+                <filter id="nodeGlow" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <!-- Rendered dynamically by js/app.js -->
+            </svg>
+          </div>
+
+          <!-- Active Era Inspector -->
+          <div class="era-inspector" id="eraInspector"></div>
+
+          <!-- Prev / Next & Full View Controls -->
+          <div class="era-nav">
+            <button id="prevEraBtn" class="btn btn-sm btn-ghost" type="button">← Previous Era</button>
+            <button id="toggleAllErasBtn" class="btn btn-sm btn-outline" type="button">Show All 6 Eras Stacked</button>
+            <button id="nextEraBtn" class="btn btn-sm btn-ghost" type="button">Next Era →</button>
+          </div>
+
+          <!-- Expandable All-Eras View (also visible in print) -->
+          <div class="all-eras-grid hidden" id="allErasGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DUAL-ALTITUDE MASTERY RADAR & RECOGNITION -->
+    <section id="mastery" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow mono">03 // DUAL-ALTITUDE MASTERY</span>
+          <h2>Boardroom Strategy Meets Hands-On Code</h2>
+          <p class="section-sub">Most careers force a choice between executive strategy and deep engineering. Select any capability axis to inspect how both altitudes reinforce each other.</p>
+        </div>
+
+        <div class="mastery-grid">
+          <!-- Interactive Radar Infographic -->
+          <div class="card radar-card">
+            <div class="radar-legend">
+              <span class="legend-item"><i class="swatch swatch-strategy"></i>Executive Strategy &amp; GTM</span>
+              <span class="legend-item"><i class="swatch swatch-handson"></i>Hands-On Architecture &amp; Code</span>
+            </div>
+            <svg id="masteryRadarSvg" viewBox="0 0 460 400" role="img" aria-label="6-Pillar Dual-Altitude Mastery Radar Chart"></svg>
+          </div>
+
+          <!-- Pillar Detail + Ambassador Certificate -->
+          <div class="mastery-side">
+            <div class="card pillar-list-card">
+              <div class="pillar-list" id="pillarList"></div>
+              <div class="pillar-detail" id="pillarDetail"></div>
+            </div>
+
+            <div class="card cert-card">
+              <div class="cert-copy">
+                <span class="eyebrow mono">VERIFIED RECOGNITION</span>
+                <h3>HashiCorp AWS ISV Ambassador #047</h3>
+                <p>Certified by HashiCorp co-founders <strong>Mitchell Hashimoto</strong> and <strong>Armon Dadgar</strong> for multi-cloud alliance excellence and field enablement across AWS and HashiCorp.</p>
+                <div class="cert-actions">
+                  <button type="button" class="btn btn-sm btn-outline" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 — signed by Mitchell Hashimoto & Armon Dadgar (Apr 28, 2023)">View Certificate</button>
+                  <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Credly Profile ↗</a>
+                </div>
+              </div>
+              <button type="button" class="cert-thumb-btn" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 — signed by Mitchell Hashimoto & Armon Dadgar (Apr 28, 2023)" aria-label="Inspect HashiCorp AWS ISV Ambassador Certificate">
+                <img src="assets/images/hashicorp-ambassador.jpg" alt="HashiCorp AWS ISV Ambassador Certificate #047" loading="lazy" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE ACCOMPLISHMENTS & PROOF POINTS -->
+    <section id="impact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow mono">04 // PROOF OF IMPACT</span>
+          <h2>Signature Accomplishments &amp; Public Work</h2>
+          <p class="section-sub">Filter by focus area to explore workshops, validated patterns, open-source contributions, talks, and enterprise transformations.</p>
+        </div>
+
+        <div class="filter-bar" id="impactFilters" role="tablist" aria-label="Filter accomplishments">
+          <button class="filter-pill active" data-filter="all" type="button">All Highlights</button>
+          <button class="filter-pill" data-filter="agentic" type="button">Agentic AI &amp; Security</button>
+          <button class="filter-pill" data-filter="cloud" type="button">Cloud &amp; IaC</button>
+          <button class="filter-pill" data-filter="community" type="button">Open Source &amp; Speaking</button>
+          <button class="filter-pill" data-filter="enterprise" type="button">Enterprise Scale</button>
+        </div>
+
+        <div class="impact-grid" id="impactGrid"></div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS & OPEN SOURCE -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow mono">05 // AUTHORSHIP &amp; OPEN SOURCE</span>
+          <h2>Published Books &amp; Code Contributions</h2>
+          <p class="section-sub">Sharing practical, battle-tested blueprints in print and in public repositories.</p>
+        </div>
+
+        <div class="books-grid" id="booksGrid"></div>
+
+        <div class="oss-block">
+          <h3 class="sub-heading">Selected Open-Source Projects &amp; Contributions</h3>
+          <div class="oss-grid" id="ossGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENTERPRISE FOOTPRINT -->
+    <section class="section section-compact">
+      <div class="container">
+        <div class="card footprint-card">
+          <div class="footprint-head">
+            <span class="eyebrow mono">06 // ENTERPRISE FOOTPRINT</span>
+            <h3>Organizations Led, Built &amp; Advised Across 34 Years</h3>
+          </div>
+          <div class="enterprise-tags" id="enterpriseTags"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEYOND THE TERMINAL -->
+    <section id="beyond" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow mono">07 // BEYOND THE TERMINAL</span>
+          <h2>Mountains, Motorsport &amp; Family</h2>
+          <p class="section-sub">Technology funds the adventure — not the other way around. Click any photo for a closer look.</p>
+        </div>
+
+        <div class="gallery-grid" id="personalGallery"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <code class="mono footer-cmd">bash$ whoami &amp;&amp; echo "Let's build something resilient."</code>
+        <p class="footer-note">Oscar Medina (@DevOpsOscar) · Lafayette &amp; Lake Tahoe, California · English &amp; Español</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/sharepointoscar" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer">Credly</a>
+        <a href="https://www.devopsoscar.dev" target="_blank" rel="noopener noreferrer">devopsoscar.dev</a>
+        <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/career-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
