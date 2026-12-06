@@ -210,7 +210,7 @@ window.CAREER_DATA = {
       ],
       highlights: [
         "Authored & maintained the official AWS EKS Blueprints for Terraform workshop: 91 global deliveries (67 virtual, 19 in-person, 5 hybrid), 4.7/5 CSAT, growing from 1 to 16 contributors across 6 countries in 6 months.",
-        "Led large-scale multi-tenant EKS/GitOps engagements for UCLA & Twitter; collaborated with AWS Copilot PMs to ship feature PRs in v1.5.0; selected as exclusive pre-GA beta tester for AWS AppStudio.",
+        "Led large-scale multi-tenant EKS/GitOps engagements for UCLA & Twitter; partnered with AWS Copilot product management to influence a new feature shipped in CLI v1.5.0; selected as exclusive pre-GA beta tester for AWS AppStudio.",
         "Co-led AWS/HashiCorp LATAM Immersion Day (1,900+ registrants, 670+ attendees, 4.69 CSAT) and built Amazon Bedrock, LangChain & Streamlit GenAI prototypes within AWS ProServe Experts Services."
       ],
       stack: ["Amazon EKS", "Terraform", "CDKTF", "ArgoCD / Rollouts", "Karpenter", "AWS Bedrock", "LangChain", "Python", "Bottlerocket"]
@@ -369,9 +369,9 @@ window.CAREER_DATA = {
       badge: "Open Source & Recognition",
       year: "2019–2026",
       title: "HashiCorp AWS ISV Ambassador #047 & Open Source Contributions",
-      metric: "Certified by Mitchell & Armon",
+      metric: "HashiCorp Ambassador #047 · OSS & Product Impact",
       description:
-        "Awarded HashiCorp AWS ISV Ambassador Certificate #047 (signed by co-founders Mitchell Hashimoto & Armon Dadgar); contributed feature PRs to AWS Copilot CLI v1.5.0, EKS Blueprints, Jenkins X, and agent-workflow-skills.",
+        "Awarded HashiCorp AWS ISV Ambassador Certificate #047 by HashiCorp; partnered with AWS Copilot product management to influence a new feature shipped in CLI v1.5.0, and contributed to EKS Blueprints, Jenkins X, and agent-workflow-skills.",
       link: "https://github.com/aws/copilot-cli/releases/tag/v1.5.0",
       linkLabel: "View AWS Copilot v1.5.0"
     },
@@ -457,9 +457,9 @@ window.CAREER_DATA = {
     },
     {
       name: "aws / copilot-cli (v1.5.0)",
-      role: "Contributor (Issue #1959 & PR #2111)",
-      description: "Partnered with AWS Copilot PMs to ship customer-driven CLI enhancements based on UCLA production needs.",
-      link: "https://github.com/aws/copilot-cli/pull/2111"
+      role: "Feature Influence & Product Collaboration (Issue #1959)",
+      description: "Partnered with AWS Copilot product management to influence a new customer-driven feature shipped in CLI v1.5.0 based on UCLA production needs.",
+      link: "https://github.com/aws/copilot-cli/releases/tag/v1.5.0"
     },
     {
       name: "SharePointOscar / MEANS",
