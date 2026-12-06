@@ -7,9 +7,9 @@ window.CAREER_DATA = {
   profile: {
     name: "Oscar Medina",
     handles: "@DevOpsOscar · @sharepointoscar",
-    headline: "Hands-On Executive & Multi-Cloud Practitioner · Author · Alpine Skier · Exotic Car Enthusiast",
+    headline: "Hands-On Executive & AI Practitioner · Custom Agent Harnesses & Runtime Security · Author & Speaker",
     subheadline:
-      "34+ years as a seasoned senior-level hands-on executive and practitioner — bridging boardroom strategy with deployable cloud, security, and Agentic AI architecture, fueled by Lake Tahoe powder days and gated-manual exotics.",
+      "34+ years operating where boardroom strategy meets working code — pairing Claude Code and Google Antigravity with custom harnesses, skills, and agents, backed by real-world Agentic Runtime Security. Fueled by fast skiing and fast cars.",
     location: "California",
     languages: "English · Español (Native)",
     yearsSpan: "1992 — 2026",
@@ -66,22 +66,22 @@ window.CAREER_DATA = {
   bios: {
     executive: {
       label: "Executive & Strategy",
-      tag: "Hands-On Executive · GTM · Alliances",
-      title: "Seasoned Hands-On Executive & Multi-Cloud Practitioner",
+      tag: "Hands-On Executive · AI Leadership · Multi-Cloud",
+      title: "Seasoned Hands-On Executive, AI Practitioner & Multi-Cloud Advisor",
       paragraphs: [
-        "Oscar Medina is a seasoned senior-level hands-on executive, Technical Field Strategy Director, Author, and Speaker with more than 34 years of experience driving cloud transformation, strategic ecosystem partnerships, and go-to-market (GTM) innovation across AWS, Microsoft Azure, and Google Cloud.",
-        "Today at HashiCorp (an IBM Company), Oscar leads multi-cloud alliance strategy while staying deep in the code — building field-ready validated patterns, moderating C-suite roundtables, and delivering hands-on workshops spanning AWS & Azure Landing Zones and Agentic AI / Non-Human Identity (NHI) security with HashiCorp Vault, SPIFFE, and IBM Verify.",
-        "Previously a Senior Cloud Architect and GenAI/DevOps Leader at Amazon Web Services (AWS ProServe Experts Services), Developer Advocate at CloudBees, Consultant at Microsoft Consulting Services, advisor at EY and PwC, and founder of his own consulting firm, Oscar has guided 25+ Fortune 500 enterprises from boardroom alignment to resilient production systems. Off the clock, he lives by the motto 'using tech to support my lifestyle' — spending winters skiing Lake Tahoe, summers paddleboarding, and enjoying motorsport and exotic cars."
+        "Oscar Medina is a senior hands-on executive, advisor, author, and speaker with more than 34 years of experience guiding enterprises across AWS, Microsoft Azure, and Google Cloud. He works where strategy meets execution — turning boardroom goals into working architectures that still hold up on day two.",
+        "Today, his work centers on the two halves of practical AI leadership: accelerating engineering with modern agentic tools like Claude Code and Google Antigravity — layered with custom harnesses, reusable skills, and specialized agents he has built — and locking those autonomous systems down with Agentic Runtime Security across non-human identities, least-privilege credentials, policy guardrails, and runtime observability.",
+        "Across three decades spanning hyperscalers, Big Four advisory, global consulting, and founding his own firm, Oscar has helped 25+ Fortune 500 organizations modernize without losing their footing. Off the clock, he keeps the same bias for precision and momentum — fueled by fast skiing and fast cars."
       ]
     },
     builder: {
       label: "Architect & Builder",
-      tag: "Hands-On · Cloud-Native · AI Security",
-      title: "From Art School & UNIX Startups to Securing Autonomous AI Agents",
+      tag: "Claude Code · Antigravity · Runtime Security",
+      title: "From Art School & UNIX Startups to Custom AI Harnesses & Runtime Security",
       paragraphs: [
-        "My career didn't start in a computer science lecture hall — it started at the Academy of Art University in San Francisco before I taught myself to code in the late '90s dot-com boom, shipping UNIX/Java and Netscape server-side JavaScript e-commerce systems at QSpace.com and Securant Technologies (acquired by RSA Security).",
-        "Over three decades I've stayed relentlessly hands-on: building SharePoint & .NET farms for global banks, co-founding startups and shipping iOS & Node.js apps, revamping Jenkins X at CloudBees, authoring the official AWS EKS Blueprints for Terraform workshop (delivered 91 times worldwide), and contributing directly to AWS Copilot CLI v1.5.0.",
-        "Now I live at the intersection of Infrastructure as Code, distributed machine identity, and Agentic AI runtime security — pairing HashiCorp Vault, SPIFFE/mTLS, dynamic Just-in-Time credentials, Terraform, and IBM Verify OAuth/CIBA flows so organizations can deploy autonomous agents with least-privilege guardrails instead of blind trust."
+        "My path into tech started at the Academy of Art University in San Francisco, not a computer science hall. In the late '90s dot-com boom I taught myself to code and shipped UNIX, Java, and Netscape server-side JavaScript apps before anyone had invented the word 'cloud.'",
+        "Thirty-four years later, the stack has evolved, but the habit stuck: I still build what I talk about. Today I work daily inside Claude Code and Google Antigravity, layering custom harnesses, reusable skills, and specialized agents that carry real engineering work from idea to verified release without skipping the guardrails.",
+        "Living inside agentic workflows every day also makes the security gap impossible to ignore. That is why I pair AI engineering with Agentic Runtime Security: giving autonomous agents short-lived machine identities (SPIFFE/mTLS), just-in-time credentials, policy ceilings, and human-in-the-loop consent (OAuth/CIBA) so they move fast without holding the keys to the kingdom."
       ]
     },
     speaker: {
@@ -89,8 +89,8 @@ window.CAREER_DATA = {
       tag: "Conferences · Podcasts · Panels",
       title: "Ready-to-Use Third-Person Speaker Introduction",
       paragraphs: [
-        "Oscar Medina (@DevOpsOscar) is a seasoned hands-on executive, Technical Field Strategy Director, and Forward Deployed Engineer at HashiCorp, an IBM Company, with over 34 years of experience spanning software engineering, enterprise cloud architecture, DevOps, and Agentic AI security across AWS, Azure, and Google Cloud.",
-        "A former AWS Senior Cloud Architect, CloudBees Developer Advocate, Microsoft Consultant, and consulting firm founder, Oscar is the author of multiple books including DevOps for SharePoint (Apress) and contributing author to GitOps and Kubernetes (Manning). He created the official AWS EKS Blueprints for Terraform workshop (91+ global deliveries, 4.7 CSAT) and speaks internationally in English and Spanish. Outside the terminal, you'll find him chasing powder on Lake Tahoe slopes, paddleboarding in the summer, or behind the wheel of a gated-manual exotic."
+        "Oscar Medina (@DevOpsOscar) is a seasoned hands-on executive, multi-cloud architect, and AI practitioner with over 34 years of experience spanning software engineering, DevOps, cloud security, and agentic AI across AWS, Azure, and Google Cloud.",
+        "A published author (DevOps for SharePoint, Apress; contributing author to GitOps and Kubernetes, Manning) and creator of the official AWS EKS Blueprints for Terraform workshop (91+ global deliveries, 4.7 CSAT), Oscar focuses on modern agentic engineering — layering Claude Code and Google Antigravity with custom harnesses, skills, and agents — paired with Agentic Runtime Security for enterprise production. Outside the terminal, he is fueled by fast skiing and fast cars."
       ]
     },
     linkedin: {
@@ -98,9 +98,9 @@ window.CAREER_DATA = {
       tag: "Profile-Ready Summary",
       title: "First-Person Narrative for LinkedIn & Advisory Profiles",
       paragraphs: [
-        "HELO — I'm Oscar. For 34+ years I've operated as a hands-on senior executive and practitioner, bridging boardroom strategy with real, deployable engineering.",
-        "I started in art and digital design in San Francisco, taught myself to code during the dot-com era, founded a consulting firm serving 25+ Fortune 500 enterprises, authored four technical books, championed open-source Kubernetes CI/CD at CloudBees, and spent nearly five years at AWS leading large-scale EKS, Terraform, and Generative AI initiatives — including authoring the official EKS Blueprints for Terraform workshop (91 global sessions, 4.7 CSAT).",
-        "Today at HashiCorp (an IBM Company), I drive multi-cloud alliance strategy across AWS, Azure, and GCP — focusing on platform engineering, HCP Landing Zones, and securing Agentic AI & Non-Human Identities with Vault, SPIFFE, mTLS, and IBM Verify. When I step away from architecture diagrams and terminals, I'm all about the outdoors — skiing all winter out of our Lake Tahoe home, SUPing in the summer, and indulging a lifelong passion for exotic cars and motorsport."
+        "HELO — I'm Oscar. For 34+ years I've worked on both sides of the whiteboard: helping leaders set clear technical direction, then opening the terminal to make sure the architecture actually runs.",
+        "My career stretches from San Francisco art school and dot-com UNIX startups to founding a consulting firm, advising 25+ Fortune 500 enterprises, writing four technical books, championing Kubernetes and GitOps globally, and authoring the AWS EKS Blueprints for Terraform workshop (91 sessions worldwide, 4.7 CSAT).",
+        "Right now, my focus is practical AI leadership from the inside out: using Claude Code and Google Antigravity with custom harnesses, skills, and agents I've built to ship stronger software faster — and pairing that speed with Agentic Runtime Security (machine identity, just-in-time credentials, policy guardrails, and runtime visibility) so enterprises can trust what they deploy. Away from the keyboard, I'm fueled by fast skiing, Tahoe summers, and fast cars."
       ]
     }
   },
@@ -217,37 +217,38 @@ window.CAREER_DATA = {
     },
     {
       id: "era-6",
-      shortLabel: "HashiCorp · IBM",
+      shortLabel: "Agentic AI & Security",
       years: "2025 – Present",
       startYear: 2025,
       endYear: 2026,
-      title: "Strategic Cloud Alliances & Agentic Runtime Security",
-      tagline: "Defining how enterprises secure autonomous AI agents and Non-Human Identities.",
+      title: "Agentic Engineering, Custom AI Harnesses & Runtime Security",
+      tagline: "Building with autonomous agents every day — and engineering the guardrails that keep them safe in production.",
       color: "#7c5cff",
       svgX: 920,
       svgY: 66,
       roles: [
-        "Technical Field Strategy Director | Forward Deployed Engineer — HashiCorp, an IBM Company (Apr 2025 – Present)",
-        "Continuous Delivery Foundation (CDF) Ambassador (2020–Present) · AWS Certified AI Practitioner (2025–2028)"
+        "Hands-On Executive Advisor & Multi-Cloud AI Practitioner (2025 – Present)",
+        "Builder of Custom Agent Harnesses, Skills & Cross-Agent Workflows (Claude Code & Google Antigravity)",
+        "Continuous Delivery Foundation (CDF) Ambassador · AWS Certified AI Practitioner (2025–2028)"
       ],
       highlights: [
-        "Created and delivered the Agentic Runtime Security on AWS Workshop with AWS, Product, Marketing & R&D — uniting HashiCorp Vault (SPIFFE, mTLS, JIT dynamic credentials, Agent Registry, RAR) with IBM Verify (OAuth 2.0 & CIBA). Delivered globally at IBM TechXchange 2026 and doubled venue capacity in Singapore.",
-        "Published 'Agentic Runtime Security on Azure: A Vision Shaped by the Microsoft Ignite Announcements', authored the AWS Landing Zones with HCP Validated Pattern, built the Azure Landing Zones L300 Workshop (AVM), and created GCP Vault/Consul reference architectures.",
-        "Co-authored HashiCorp blogs on Serverless AI Agents (Strands + MCP + HCP Vault) and Langflow/Prisma AIRS on EKS, and co-hosted the IDC & AWS Virtual Roundtable 'Day 2 on AWS' on governing machine identities."
+        "Built custom harnesses, reusable workflow skills (agent-workflow-skills), and specialized subagents shared across Claude Code and Google Antigravity — turning repeatable engineering discipline into daily AI velocity.",
+        "Designed and delivered hands-on Agentic Runtime Security workshops across AWS and multi-cloud — combining SPIFFE/mTLS machine identity, Vault dynamic JIT credentials, ceiling policies, and OAuth/CIBA consent workflows (delivered at IBM TechXchange 2026 and doubled venue capacity in Singapore).",
+        "Published multi-cloud AI security guidance (including Azure Ignite agentic runtime patterns, serverless Strands/MCP agents, and AWS/Azure Landing Zones) and co-hosted the IDC & AWS 'Day 2 on AWS' executive roundtable."
       ],
-      stack: ["HashiCorp Vault", "SPIFFE / SPIRE", "HCP Terraform", "IBM Verify (CIBA)", "Agentic AI / MCP", "AWS / Azure / GCP", "Sentinel"]
+      stack: ["Claude Code", "Google Antigravity", "Custom Harnesses & Skills", "Agentic Runtime Security", "SPIFFE / Vault / CIBA", "MCP", "AWS · Azure · GCP"]
     }
   ],
 
   masteryPillars: [
     {
       id: "agentic-security",
-      label: "Agentic AI & NHI Security",
-      shortLabel: "Agentic AI &\nNHI Security",
-      strategy: 95,
-      handsOn: 94,
+      label: "Agentic Engineering & Security",
+      shortLabel: "Agentic AI\n& Security",
+      strategy: 96,
+      handsOn: 96,
       summary:
-        "Securing autonomous AI agents and Non-Human Identities with HashiCorp Vault, SPIFFE/mTLS, dynamic JIT credentials, IBM Verify OAuth 2.0 / CIBA consent, Amazon Bedrock, Strands, and MCP."
+        "Pairing daily hands-on AI engineering (Claude Code, Google Antigravity, custom harnesses, skills & agents) with production Agentic Runtime Security — SPIFFE/mTLS, dynamic JIT credentials, Vault, OAuth/CIBA consent, and MCP."
     },
     {
       id: "multicloud-iac",
@@ -299,14 +300,25 @@ window.CAREER_DATA = {
   accomplishments: [
     {
       category: "agentic",
-      badge: "Agentic AI & Security",
+      badge: "Agentic Engineering",
+      year: "2025–2026",
+      title: "Custom AI Harnesses, Skills & Cross-Agent Workflows",
+      metric: "Claude Code + Google Antigravity",
+      description:
+        "Built reusable engineering harnesses, domain skills, and specialized subagents shared directly across Claude Code and Google Antigravity — showing how clear guardrails turn AI coding tools into reliable enterprise delivery.",
+      link: "https://github.com/sharepointoscar/agent-workflow-skills",
+      linkLabel: "Explore agent-workflow-skills"
+    },
+    {
+      category: "agentic",
+      badge: "Agentic Runtime Security",
       year: "2025–2026",
       title: "Agentic Runtime Security Workshops — Global Field Traction",
       metric: "IBM TechXchange · 2x Capacity in Singapore",
       description:
-        "Flagship joint GTM workshop uniting HashiCorp Vault (SPIFFE, mTLS, JIT credentials, Agent Registry, RAR) with IBM Verify (OAuth 2.0 & CIBA). Delivered live at IBM TechXchange 2026 and doubled venue capacity in Singapore.",
+        "Hands-on runtime security architecture uniting SPIFFE/mTLS machine identity, Vault dynamic JIT credentials, Agent Registry, ceiling policies, and OAuth/CIBA consent. Delivered at IBM TechXchange 2026 and doubled venue capacity in Singapore.",
       link: "https://www.linkedin.com/feed/update/urn:li:activity:7520877216075788288/",
-      linkLabel: "Read IBM TechXchange Update"
+      linkLabel: "Read Global Workshop Update"
     },
     {
       category: "agentic",
