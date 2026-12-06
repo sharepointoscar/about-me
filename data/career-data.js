@@ -346,12 +346,12 @@ window.CAREER_DATA = {
       category: "cloud",
       badge: "Multi-Cloud Alliances",
       year: "2025–2026",
-      title: "AWS & Azure Landing Zones with HCP Control Plane",
-      metric: "Validated Pattern + L300 Workshop",
+      title: "AWS & Azure Landing Zones with HCP as the Control Plane (HVD)",
+      metric: "HashiCorp Validated Design (HVD) + L300 Workshop",
       description:
-        "Authored the official AWS Landing Zones with HCP Validated Pattern, built the Azure Landing Zones with HCP & Azure Verified Modules (AVM) L300 workshop, and created deployable GCP Vault & Consul reference architectures.",
-      link: "https://developer.hashicorp.com",
-      linkLabel: "HashiCorp Developer Docs"
+        "Authored the official AWS Landing Zones with HCP as the Control Plane HashiCorp Validated Design (HVD), built the Azure Landing Zones with HCP & Azure Verified Modules (AVM) L300 workshop, and created deployable GCP Vault & Consul reference architectures.",
+      link: "https://developer.hashicorp.com/validated-patterns/terraform/build-aws-lz-with-terraform",
+      linkLabel: "View AWS Landing Zones HVD"
     },
     {
       category: "community",
