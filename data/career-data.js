@@ -47,7 +47,7 @@ window.CAREER_DATA = {
       value: 1900,
       suffix: "+",
       label: "LATAM Immersion Registrants",
-      detail: "670+ live attendees · 4.69 CSAT (EN/ES)"
+      detail: "670+ live attendees · 4.69 CSAT"
     },
     {
       value: 4,
@@ -211,7 +211,7 @@ window.CAREER_DATA = {
       highlights: [
         "Authored & maintained the official AWS EKS Blueprints for Terraform workshop: 91 global deliveries (67 virtual, 19 in-person, 5 hybrid), 4.7/5 CSAT, growing from 1 to 16 contributors across 6 countries in 6 months.",
         "Led large-scale multi-tenant EKS/GitOps engagements for UCLA & Twitter; collaborated with AWS Copilot PMs to ship feature PRs in v1.5.0; selected as exclusive pre-GA beta tester for AWS AppStudio.",
-        "Co-led AWS/HashiCorp LATAM Immersion Day in Spanish (1,900+ registrants, 670+ attendees, 4.69 CSAT) and built Amazon Bedrock, LangChain & Streamlit GenAI prototypes within AWS ProServe Experts Services."
+        "Co-led AWS/HashiCorp LATAM Immersion Day (1,900+ registrants, 670+ attendees, 4.69 CSAT) and built Amazon Bedrock, LangChain & Streamlit GenAI prototypes within AWS ProServe Experts Services."
       ],
       stack: ["Amazon EKS", "Terraform", "CDKTF", "ArgoCD / Rollouts", "Karpenter", "AWS Bedrock", "LangChain", "Python", "Bottlerocket"]
     },
@@ -355,12 +355,12 @@ window.CAREER_DATA = {
     },
     {
       category: "community",
-      badge: "Bilingual Community Impact",
+      badge: "Community Impact",
       year: "2023–2024",
-      title: "AWS / HashiCorp LATAM Immersion Day (Spanish) & Live CDKTF",
+      title: "AWS / HashiCorp LATAM Immersion Day & Live CDKTF",
       metric: "1,900+ Registrants · 4.69 CSAT",
       description:
-        "Led flagship Spanish-language AWS & HashiCorp Immersion Day reaching 1,900+ registrants and 670+ live participants; partnered with HashiCorp CDKTF PM on a 1.7K+ view live YouTube session and official HashiCorp blog.",
+        "Led flagship AWS & HashiCorp LATAM Immersion Day reaching 1,900+ registrants and 670+ live participants; partnered with HashiCorp CDKTF PM on a 1.7K+ view live YouTube session and official HashiCorp blog.",
       link: "https://www.youtube.com/watch?v=ijgKc6vGVyM",
       linkLabel: "Watch Live Session"
     },
