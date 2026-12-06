@@ -9,7 +9,7 @@ window.CAREER_DATA = {
     handles: "@DevOpsOscar · @sharepointoscar",
     headline: "Hands-On Executive & AI Practitioner · Custom Agent Harnesses & Runtime Security · Author & Speaker",
     subheadline:
-      "34+ years operating where boardroom strategy meets working code — pairing Claude Code and Google Antigravity with custom harnesses, skills, and agents, backed by real-world Agentic Runtime Security. Fueled by fast skiing and fast cars.",
+      "34+ years operating where boardroom strategy meets working code — helping organizations build faster with autonomous AI and lock it down when it matters. Fueled by fast skiing and fast cars.",
     location: "California",
     languages: "English · Español (Native)",
     yearsSpan: "1992 — 2026",
