@@ -94,6 +94,11 @@
     });
 
     nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeNav));
+    document.addEventListener("click", (e) => {
+      if (!nav.classList.contains("hidden") && !nav.contains(e.target) && !btn.contains(e.target)) {
+        closeNav();
+      }
+    });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !nav.classList.contains("hidden")) {
         closeNav();
@@ -106,7 +111,8 @@
   function initScrollspy() {
     if (!("IntersectionObserver" in window)) return;
     const navLinks = $$(".nav-links a, .mobile-nav-inner a");
-    const sections = ["bio", "timeline", "mastery", "impact", "publications", "beyond", "notes"]
+    const desktopMap = { footprint: "publications", notes: "beyond" };
+    const sections = ["bio", "timeline", "mastery", "impact", "publications", "footprint", "beyond", "notes"]
       .map((id) => document.getElementById(id))
       .filter(Boolean);
 
@@ -115,8 +121,11 @@
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const id = entry.target.id;
+          const desktopId = desktopMap[id] || id;
           navLinks.forEach((a) => {
-            const match = a.getAttribute("href") === `#${id}`;
+            const isMobile = Boolean(a.closest(".mobile-nav-inner"));
+            const targetId = isMobile ? id : desktopId;
+            const match = a.getAttribute("href") === `#${targetId}`;
             a.classList.toggle("active", match);
             if (match) a.setAttribute("aria-current", "location");
             else a.removeAttribute("aria-current");
@@ -169,6 +178,29 @@
       .join("");
   }
 
+  /* ---------- URL State Sync (?bio=...&era=...) ---------- */
+  function readUrlState() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const bioParam = params.get("bio");
+      if (bioParam && data.bios[bioParam]) state.activeBio = bioParam;
+      const eraParam = params.get("era");
+      if (eraParam) {
+        const idx = data.eras.findIndex((e) => e.id === eraParam);
+        if (idx !== -1) state.activeEraIndex = idx;
+      }
+    } catch { /* ignore */ }
+  }
+
+  function syncUrlState() {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("bio", state.activeBio);
+      url.searchParams.set("era", data.eras[state.activeEraIndex].id);
+      window.history.replaceState(null, "", url.toString());
+    } catch { /* ignore */ }
+  }
+
   /* ---------- Bio Studio (In-Place Tab Updates — Focus Preserved) ---------- */
   function initBioStudio() {
     const tabsEl = $("#bioTabs");
@@ -189,11 +221,13 @@
       if (!btn) return;
       state.activeBio = btn.dataset.bio;
       updateBioStudio();
+      syncUrlState();
     });
 
     bindTablistKeys(tabsEl, ".tab-btn", (idx) => {
       state.activeBio = keys[idx];
       updateBioStudio();
+      syncUrlState();
     });
 
     updateBioStudio();
@@ -225,11 +259,6 @@
     const bio = data.bios[targetKey];
     const text = bio.paragraphs.join("\n\n");
 
-    if (bioKey && state.activeBio !== bioKey) {
-      state.activeBio = bioKey;
-      updateBioStudio();
-    }
-
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(text);
@@ -255,7 +284,18 @@
       if (ok) {
         showToast(`Copied "${bio.label}" to clipboard.`);
       } else {
-        showToast("Could not copy automatically — select the bio text in the Bio section.");
+        state.activeBio = targetKey;
+        updateBioStudio();
+        $("#bio")?.scrollIntoView({ behavior: "smooth" });
+        const body = $("#bioBody");
+        if (body && window.getSelection) {
+          const range = document.createRange();
+          range.selectNodeContents(body);
+          const sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        }
+        showToast("Bio selected below — press Cmd/Ctrl+C to copy.");
       }
     }
   }
@@ -291,7 +331,6 @@
   function buildCareerArcSvg() {
     const svg = $("#careerArcSvg");
     const defs = svg.querySelector("defs").outerHTML;
-    const title = svg.querySelector("title").outerHTML;
 
     const pts = data.eras.map((e) => ({ x: e.svgX, y: e.svgY }));
     let pathD = `M ${pts[0].x} ${pts[0].y}`;
@@ -316,8 +355,8 @@
         const labelY = e.svgY < 96 ? e.svgY + 34 : e.svgY - 26;
         const subY = labelY + 14;
         return `
-        <g class="svg-era-node era-tone-${e.tone}" id="svg-era-node-${idx}" data-era-idx="${idx}"
-           tabindex="0" role="button" aria-label="${e.years}: ${e.title}">
+        <g class="svg-era-node era-tone-${e.tone}" id="svg-era-node-${idx}" data-era-idx="${idx}">
+          <circle class="hit" cx="${e.svgX}" cy="${e.svgY}" r="32" fill="transparent" />
           <circle class="halo" cx="${e.svgX}" cy="${e.svgY}" r="20" fill="var(--era-color)" fill-opacity="0" />
           <circle class="ring" cx="${e.svgX}" cy="${e.svgY}" r="14" fill="none" stroke="var(--era-color)" stroke-width="2" stroke-opacity="0" />
           <circle class="core" cx="${e.svgX}" cy="${e.svgY}" r="7.5" fill="var(--era-color)" stroke="var(--bg-surface)" stroke-width="2.5" />
@@ -328,9 +367,8 @@
       .join("");
 
     svg.innerHTML = `
-      ${title}
       ${defs}
-      <text class="svg-axis-label" x="34" y="22">SCOPE &amp; IMPACT ↑</text>
+      <text class="svg-axis-label" x="34" y="22">6-CHAPTER PROGRESSION · 1992–2026</text>
       <line x1="34" y1="265" x2="986" y2="265" stroke="var(--border-strong)" stroke-width="1" />
       ${gridLines}
       <path d="${areaD}" fill="url(#arcAreaGrad)" />
@@ -341,18 +379,13 @@
     $$("#careerArcSvg .svg-era-node").forEach((node) => {
       const idx = Number(node.dataset.eraIdx);
       node.addEventListener("click", () => selectEra(idx, true));
-      node.addEventListener("keydown", (ev) => {
-        if (ev.key === "Enter" || ev.key === " ") {
-          ev.preventDefault();
-          selectEra(idx, true);
-        }
-      });
     });
   }
 
   function selectEra(idx, smoothScroll) {
     state.activeEraIndex = idx;
     updateCareerArc(smoothScroll);
+    syncUrlState();
   }
 
   function updateCareerArc(smoothScroll) {
@@ -430,7 +463,7 @@
         <span class="era-years-badge">${e.years} · ${e.shortLabel}</span>
         <h4>${e.title}</h4>
         <ul>
-          ${e.roles.slice(0, 2).map((r) => `<li><strong>${r}</strong></li>`).join("")}
+          ${e.roles.map((r) => `<li><strong>${r}</strong></li>`).join("")}
           ${e.highlights.map((h) => `<li>${h}</li>`).join("")}
         </ul>
       </div>`
@@ -462,6 +495,22 @@
       state.activePillarIndex = idx;
       updateMastery();
     });
+
+    // Populate complete print-only Dual-Altitude summary so PDF export never drops pillars
+    const printEl = $("#allPillarsPrint");
+    if (printEl) {
+      printEl.innerHTML = data.masteryPillars
+        .map(
+          (p) => `
+        <div class="mini-era-card">
+          <h4>${p.label}</h4>
+          <p><strong>Boardroom:</strong> ${p.boardroom}</p>
+          <p><strong>Hands-On:</strong> ${p.handsOn}</p>
+          <p class="proof-line"><strong>Proof:</strong> ${p.proof}</p>
+        </div>`
+        )
+        .join("");
+    }
 
     updateMastery();
   }
@@ -505,36 +554,52 @@
         ? data.accomplishments
         : data.accomplishments.filter((a) => a.category === state.activeImpactFilter);
 
-    $("#impactGrid").innerHTML = items
-      .map(
-        (a) => `
-      <article class="impact-card">
-        <div class="impact-top">
-          <span class="impact-badge">${a.badge}</span>
-          <span class="impact-year">${a.year}</span>
-        </div>
-        <h3>${a.title}</h3>
-        <div class="impact-metric">${a.metric}</div>
-        <p>${a.description}</p>
-        <a href="${a.link}" target="_blank" rel="noopener noreferrer" class="impact-link">${a.linkLabel}</a>
-      </article>`
-      )
-      .join("");
+    const grid = $("#impactGrid");
+    if (items.length === 0) {
+      grid.innerHTML = `<div class="empty-state"><p>No highlights match this filter.</p><button type="button" class="btn btn-sm btn-outline" id="resetImpactBtn">Show All Highlights</button></div>`;
+      $("#resetImpactBtn")?.addEventListener("click", () => {
+        state.activeImpactFilter = "all";
+        updateFilterButtons("#impactFilters", "filter", "all");
+        renderImpact();
+      });
+    } else {
+      grid.innerHTML = items
+        .map(
+          (a) => `
+        <article class="impact-card">
+          <div class="impact-top">
+            <span class="impact-badge">${a.badge}</span>
+            <span class="impact-year">${a.year}</span>
+          </div>
+          <h3>${a.title}</h3>
+          <div class="impact-metric">${a.metric}</div>
+          <p>${a.description}</p>
+          <a href="${a.link}" target="_blank" rel="noopener noreferrer" class="impact-link">${a.linkLabel}<span class="sr-only"> (opens in new tab)</span></a>
+        </article>`
+        )
+        .join("");
+    }
 
     const status = $("#impactStatus");
     if (status) status.textContent = `Showing ${items.length} of ${data.accomplishments.length} highlights.`;
   }
 
+  function updateFilterButtons(containerSel, dataKey, activeVal) {
+    $$(containerSel + " .filter-pill").forEach((b) => {
+      const match = b.dataset[dataKey] === activeVal;
+      b.classList.toggle("active", match);
+      b.setAttribute("aria-pressed", String(match));
+    });
+  }
+
   function initImpactFilters() {
     $$("#impactFilters .filter-pill").forEach((btn) => {
+      const f = btn.dataset.filter;
+      const count = f === "all" ? data.accomplishments.length : data.accomplishments.filter((a) => a.category === f).length;
+      btn.textContent = `${btn.textContent} (${count})`;
       btn.addEventListener("click", () => {
-        $$("#impactFilters .filter-pill").forEach((b) => {
-          b.classList.remove("active");
-          b.setAttribute("aria-pressed", "false");
-        });
-        btn.classList.add("active");
-        btn.setAttribute("aria-pressed", "true");
-        state.activeImpactFilter = btn.dataset.filter;
+        state.activeImpactFilter = f;
+        updateFilterButtons("#impactFilters", "filter", f);
         renderImpact();
       });
     });
@@ -606,7 +671,7 @@
         (item) => `
       <article class="gallery-card">
         <button type="button" class="gallery-img-btn" data-lightbox="${item.image}" data-caption="${item.title} — ${item.caption}" aria-label="View ${item.title}">
-          <img src="${item.image}" alt="${item.title}" loading="lazy" />
+          <img src="${item.image}" alt="${item.alt || item.title}" loading="lazy" />
         </button>
         <div class="gallery-body">
           <span class="gallery-tag">${item.tag}</span>
@@ -626,20 +691,29 @@
         ? data.fieldNotes
         : data.fieldNotes.filter((n) => n.category === state.activeNoteFilter);
 
-    grid.innerHTML = items
-      .map(
-        (n) => `
-      <a href="${n.link}" target="_blank" rel="noopener noreferrer" class="note-card">
-        <div class="note-meta">
-          <span class="note-platform is-${n.category}">${n.platform}</span>
-          <span class="note-date">${n.date}</span>
-        </div>
-        <h3>${n.title}</h3>
-        <p class="note-quote">“${n.quote}”</p>
-        <span class="note-cta">View Original Post</span>
-      </a>`
-      )
-      .join("");
+    if (items.length === 0) {
+      grid.innerHTML = `<div class="empty-state"><p>No field notes match this filter.</p><button type="button" class="btn btn-sm btn-outline" id="resetNotesBtn">Show All Moments</button></div>`;
+      $("#resetNotesBtn")?.addEventListener("click", () => {
+        state.activeNoteFilter = "all";
+        updateFilterButtons("#notesFilters", "noteFilter", "all");
+        renderFieldNotes();
+      });
+    } else {
+      grid.innerHTML = items
+        .map(
+          (n) => `
+        <a href="${n.link}" target="_blank" rel="noopener noreferrer" class="note-card">
+          <div class="note-meta">
+            <span class="note-platform is-${n.category}">${n.platform}</span>
+            <span class="note-date">${n.date}</span>
+          </div>
+          <h3>${n.title}</h3>
+          <p class="note-quote">“${n.quote}”</p>
+          <span class="note-cta">View Original Post ↗<span class="sr-only"> (opens in new tab)</span></span>
+        </a>`
+        )
+        .join("");
+    }
 
     const status = $("#notesStatus");
     if (status) status.textContent = `Showing ${items.length} of ${data.fieldNotes.length} field notes.`;
@@ -647,14 +721,12 @@
 
   function initNoteFilters() {
     $$("#notesFilters .filter-pill").forEach((btn) => {
+      const f = btn.dataset.noteFilter;
+      const count = f === "all" ? data.fieldNotes.length : data.fieldNotes.filter((n) => n.category === f).length;
+      btn.textContent = `${btn.textContent} (${count})`;
       btn.addEventListener("click", () => {
-        $$("#notesFilters .filter-pill").forEach((b) => {
-          b.classList.remove("active");
-          b.setAttribute("aria-pressed", "false");
-        });
-        btn.classList.add("active");
-        btn.setAttribute("aria-pressed", "true");
-        state.activeNoteFilter = btn.dataset.noteFilter;
+        state.activeNoteFilter = f;
+        updateFilterButtons("#notesFilters", "noteFilter", f);
         renderFieldNotes();
       });
     });
@@ -672,7 +744,7 @@
     function openLightbox(src, caption, triggerEl) {
       lastFocused = triggerEl || document.activeElement;
       img.src = src;
-      img.alt = caption || "";
+      img.alt = "";
       cap.textContent = caption || "";
       lb.classList.remove("hidden");
       document.body.style.overflow = "hidden";
@@ -738,9 +810,37 @@
         ? "Hide Stacked View"
         : "Show All 6 Eras Stacked";
     });
+    // Temporarily show all filtered cards during PDF print export
+    let savedImpactFilter = null;
+    let savedNoteFilter = null;
+    window.addEventListener("beforeprint", () => {
+      if (state.activeImpactFilter !== "all") {
+        savedImpactFilter = state.activeImpactFilter;
+        state.activeImpactFilter = "all";
+        renderImpact();
+      }
+      if (state.activeNoteFilter !== "all") {
+        savedNoteFilter = state.activeNoteFilter;
+        state.activeNoteFilter = "all";
+        renderFieldNotes();
+      }
+    });
+    window.addEventListener("afterprint", () => {
+      if (savedImpactFilter) {
+        state.activeImpactFilter = savedImpactFilter;
+        savedImpactFilter = null;
+        renderImpact();
+      }
+      if (savedNoteFilter) {
+        state.activeNoteFilter = savedNoteFilter;
+        savedNoteFilter = null;
+        renderFieldNotes();
+      }
+    });
   }
 
   /* ---------- Bootstrap ---------- */
+  readUrlState();
   initTheme();
   initMobileNav();
   renderHero();

@@ -7,9 +7,9 @@ window.CAREER_DATA = {
   profile: {
     name: "Oscar Medina",
     handles: "@DevOpsOscar · @sharepointoscar",
-    headline: "Hands-On Executive & AI Practitioner · Custom Agent Harnesses & Runtime Security · Author & Speaker",
+    headline: "Principal & Sr. Hands-On Architect · Executive Advisor · AI Builder · Author & Speaker",
     subheadline:
-      "34+ years operating where boardroom strategy meets working code — helping organizations build faster with autonomous AI and lock it down when it matters. Fueled by fast skiing and fast cars.",
+      "34+ years as a hands-on principal architect and senior executive — designing resilient multi-cloud systems, building faster with autonomous AI, and locking them down when it matters. Fueled by fast skiing and fast cars.",
     location: "California",
     languages: "English · Español (Native)",
     yearsSpan: "1992 — 2026",
@@ -60,21 +60,21 @@ window.CAREER_DATA = {
   bios: {
     executive: {
       label: "Executive & Strategy",
-      tag: "Hands-On Executive · AI Leadership · Multi-Cloud",
-      title: "Seasoned Hands-On Executive, AI Practitioner & Multi-Cloud Advisor",
+      tag: "Principal Architect · Executive Advisor · AI Builder",
+      title: "Principal & Sr. Hands-On Architect, Executive Advisor & AI Builder",
       paragraphs: [
-        "Oscar Medina is a senior hands-on executive, advisor, author, and speaker with more than 34 years of experience guiding enterprises across AWS, Microsoft Azure, and Google Cloud. He works where strategy meets execution — turning boardroom goals into working architectures that still hold up on day two.",
-        "Today, his work centers on the two halves of practical AI leadership: accelerating engineering with modern agentic tools like Claude Code and Google Antigravity — layered with custom harnesses, reusable skills, and specialized agents he has built — and locking those autonomous systems down with Agentic Runtime Security across non-human identities, least-privilege credentials, policy guardrails, and runtime observability.",
+        "Oscar Medina is a Principal & Senior Hands-On Architect, executive advisor, author, and speaker with more than 34 years of experience designing and shipping enterprise systems across AWS, Microsoft Azure, and Google Cloud. Never boxed into a single title, he moves fluently between boardroom strategy and hands-on architecture — turning business priorities into resilient systems that hold up on day two.",
+        "Today, his work spans both halves of practical AI adoption: accelerating software delivery with modern agentic tools like Claude Code and Google Antigravity — layered with custom harnesses, reusable skills, and specialized agents he has built — and securing those autonomous systems with Agentic Runtime Security across non-human identities, least-privilege credentials, policy guardrails, and runtime observability.",
         "Across three decades spanning hyperscalers, Big Four advisory, global consulting, and founding his own firm, Oscar has helped 25+ Fortune 500 organizations modernize without losing their footing. Off the clock, he keeps the same bias for precision and momentum — fueled by fast skiing and fast cars."
       ]
     },
     builder: {
       label: "Architect & Builder",
-      tag: "Claude Code · Antigravity · Runtime Security",
-      title: "From Art School & UNIX Startups to Custom AI Harnesses & Runtime Security",
+      tag: "Principal Architecture · Claude Code · Antigravity · Security",
+      title: "From Art School & UNIX Startups to Principal Multi-Cloud & AI Architecture",
       paragraphs: [
         "My path into tech started at the Academy of Art University in San Francisco, not a computer science hall. In the late '90s dot-com boom I taught myself to code and shipped UNIX, Java, and Netscape server-side JavaScript apps before anyone had invented the word 'cloud.'",
-        "Thirty-four years later, the stack has evolved, but the habit stuck: I still build what I talk about. Today I work daily inside Claude Code and Google Antigravity, layering custom harnesses, reusable skills, and specialized agents that carry real engineering work from idea to verified release without skipping the guardrails.",
+        "Thirty-four years later, the stack has evolved, but the habit stuck: I am a hands-on principal architect who still builds what I design. Today I work daily inside Claude Code and Google Antigravity, layering custom harnesses, reusable skills, and specialized agents that carry real engineering work from idea to verified release without skipping the guardrails.",
         "Living inside agentic workflows every day also makes the security gap impossible to ignore. That is why I pair AI engineering with Agentic Runtime Security: giving autonomous agents short-lived machine identities (SPIFFE/mTLS), just-in-time credentials, policy ceilings, and human-in-the-loop consent (OAuth/CIBA) so they move fast without holding the keys to the kingdom."
       ]
     },
@@ -83,7 +83,7 @@ window.CAREER_DATA = {
       tag: "Conferences · Podcasts · Panels",
       title: "Ready-to-Use Third-Person Speaker Introduction",
       paragraphs: [
-        "Oscar Medina (@DevOpsOscar) is a seasoned hands-on executive, multi-cloud architect, and AI practitioner with over 34 years of experience spanning software engineering, DevOps, cloud security, and agentic AI across AWS, Azure, and Google Cloud.",
+        "Oscar Medina (@DevOpsOscar) is a Principal & Senior Hands-On Architect, executive advisor, and AI builder with over 34 years of experience spanning software engineering, multi-cloud architecture, DevOps, and cloud security across AWS, Azure, and Google Cloud.",
         "A published author (DevOps for SharePoint, Apress; contributing author to GitOps and Kubernetes, Manning) and creator of the official AWS EKS Blueprints for Terraform workshop (91+ global deliveries, 4.7 CSAT), Oscar focuses on modern agentic engineering — layering Claude Code and Google Antigravity with custom harnesses, skills, and agents — paired with Agentic Runtime Security for enterprise production. Outside the terminal, he is fueled by fast skiing and fast cars."
       ]
     },
@@ -92,9 +92,9 @@ window.CAREER_DATA = {
       tag: "Profile-Ready Summary",
       title: "First-Person Narrative for LinkedIn & Advisory Profiles",
       paragraphs: [
-        "HELO — I'm Oscar. For 34+ years I've worked on both sides of the whiteboard: helping leaders set clear technical direction, then opening the terminal to make sure the architecture actually runs.",
+        "HELO — I'm Oscar. For 34+ years I've operated as a hands-on principal architect and senior executive — working on both sides of the whiteboard so strategy actually survives contact with production.",
         "My career stretches from San Francisco art school and dot-com UNIX startups to founding a consulting firm, advising 25+ Fortune 500 enterprises, writing four technical books, championing Kubernetes and GitOps globally, and authoring the AWS EKS Blueprints for Terraform workshop (91 sessions worldwide, 4.7 CSAT).",
-        "Right now, my focus is practical AI leadership from the inside out: using Claude Code and Google Antigravity with custom harnesses, skills, and agents I've built to ship stronger software faster — and pairing that speed with Agentic Runtime Security (machine identity, just-in-time credentials, policy guardrails, and runtime visibility) so enterprises can trust what they deploy. Away from the keyboard, I'm fueled by fast skiing, Tahoe summers, and fast cars."
+        "Right now, my focus is practical AI leadership from the inside out: using Claude Code and Google Antigravity with custom harnesses, skills, and agents I've built to ship stronger software faster — and pairing that speed with Agentic Runtime Security (short-lived machine identities, just-in-time credentials, policy guardrails, and runtime visibility) so enterprises can trust what they deploy. Away from the keyboard, I'm fueled by fast skiing, Tahoe summers, and fast cars."
       ]
     }
   },
@@ -465,33 +465,41 @@ window.CAREER_DATA = {
       name: "SharePointOscar / MEANS",
       role: "Creator",
       description: "Real-time full-stack JavaScript boilerplate uniting MongoDB, Express, Angular, Node.js, and Sails.js.",
-      link: "https://github.com/sharepointoscar"
+      link: "https://github.com/SharePointOscar/MEANS"
     }
   ],
 
   enterpriseGroups: [
     {
-      label: "Hyperscalers & Cloud Platforms",
+      label: "Hyperscalers & Platforms",
       items: ["Amazon Web Services", "Microsoft", "CloudBees", "HashiCorp (IBM)"]
     },
     {
-      label: "Global Advisory & Consulting",
+      label: "Global Advisory",
       items: ["EY", "PwC", "SharePointAce Consulting Group"]
     },
     {
-      label: "Enterprise & Public-Sector Engagements",
-      items: [
-        "Bank of America", "Wells Fargo", "PNC Bank", "Kaiser Permanente", "Centene",
-        "Honeywell", "Cisco", "Walmart.com", "Bacardi", "AMD", "Nikon", "Beats Music",
-        "Twitter / X", "UCLA", "AstraZeneca / ZS Pharma", "Westfield", "Sierra Nevada Corp",
-        "Atlas Air", "Genomic Health", "UCSF Medical Center"
-      ]
+      label: "Financial Services",
+      items: ["Bank of America", "Wells Fargo", "PNC Bank"]
+    },
+    {
+      label: "Healthcare & Life Sciences",
+      items: ["Kaiser Permanente", "Centene", "AstraZeneca / ZS Pharma", "Genomic Health", "UCSF Medical Center"]
+    },
+    {
+      label: "Tech, Media & Retail",
+      items: ["Cisco", "Twitter / X", "Walmart.com", "Beats Music", "AMD", "Nikon", "Westfield", "Bacardi"]
+    },
+    {
+      label: "Aerospace, Industrial & Public Sector",
+      items: ["Honeywell", "Sierra Nevada Corp", "Atlas Air", "UCLA"]
     }
   ],
 
   personalGallery: [
     {
       image: "assets/images/skiing-chute.jpg",
+      alt: "Oscar Medina carving a steep snow-covered alpine chute under a clear blue Sierra sky",
       tag: "Alpine Skiing · Primary Passion",
       title: "Chasing Steep Lines & Bluebird Powder",
       caption:
@@ -499,6 +507,7 @@ window.CAREER_DATA = {
     },
     {
       image: "assets/images/skiing-steeze.jpg",
+      alt: "Oscar Medina catching mid-air on skis above a snowy Sierra run framed by tall pines",
       tag: "Sierra Winter",
       title: "Working on the Steeze",
       caption:
@@ -506,6 +515,7 @@ window.CAREER_DATA = {
     },
     {
       image: "assets/images/tahoe-sup.jpg",
+      alt: "Point-of-view shot from the nose of a stand-up paddleboard gliding across calm blue Lake Tahoe water",
       tag: "Outdoors · Summer Tahoe",
       title: "Lake Tahoe Stand-Up Paddleboarding",
       caption:
@@ -513,6 +523,7 @@ window.CAREER_DATA = {
     },
     {
       image: "assets/images/porsche-gt4.jpg",
+      alt: "Blue and orange Gulf-livery Porsche GT4 with racing number 2 parked beside a silver Porsche GT4",
       tag: "Exotic Cars & Motorsport",
       title: "Porsche GT4 — Pedro Rodríguez #2 Livery",
       caption:
@@ -520,6 +531,7 @@ window.CAREER_DATA = {
     },
     {
       image: "assets/images/audi-r8-jenknsx.jpg",
+      alt: "Black Audi R8 rear three-quarter view featuring a custom California JENKNSX license plate",
       tag: "Exotic Cars · Builder DNA",
       title: "The JENKNSX Audi R8",
       caption:
@@ -527,6 +539,7 @@ window.CAREER_DATA = {
     },
     {
       image: "assets/images/gated-manual.jpg",
+      alt: "Close-up of a metallic open-gate six-speed manual gear shifter inside an Audi R8 cockpit",
       tag: "Mechanical Craft",
       title: "The Art of the Gated Manual",
       caption:

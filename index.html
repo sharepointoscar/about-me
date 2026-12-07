@@ -25,6 +25,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var s = localStorage.getItem("om-theme");
+        var t = s || (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <a href="#top" class="skip-link">Skip to main content</a>
@@ -49,7 +58,9 @@
 
       <div class="header-actions">
         <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme">
-          <svg class="icon-svg" id="themeIconSvg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+          <svg class="icon-svg" id="themeIconSvg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
         </button>
         <button id="printBtn" class="btn btn-sm btn-outline" type="button">Export PDF</button>
         <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
@@ -84,7 +95,7 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="helo-pill">
-            <span class="mono">HELO (SMTP)</span>
+            <span class="mono">HELO</span>
             <span class="pill-sep" aria-hidden="true">·</span>
             <span>34+ YEARS IN TECH</span>
             <span class="pill-sep" aria-hidden="true">·</span>
@@ -93,16 +104,10 @@
 
           <h1 class="hero-title">
             Oscar Medina
-            <span class="hero-accent">Hands-On Executive &amp; AI Practitioner</span>
+            <span class="hero-accent">Principal &amp; Sr. Hands-On Architect · Executive Advisor · AI Builder</span>
           </h1>
 
           <p class="hero-lead" id="heroSubheadline"></p>
-
-          <div class="hero-meta">
-            <span class="meta-chip"><strong>AI Craft:</strong> Claude Code · Antigravity · Custom Harnesses &amp; Agents</span>
-            <span class="meta-chip"><strong>Security:</strong> Agentic Runtime Security · Multi-Cloud IaC</span>
-            <span class="meta-chip"><strong>Fuel:</strong> Fast Skiing &amp; Fast Cars</span>
-          </div>
 
           <div class="hero-cta">
             <a href="#timeline" class="btn btn-primary">Explore 34-Year Arc</a>
@@ -117,17 +122,17 @@
             </div>
             <div class="portrait-terminal" aria-label="Profile command summary">
               <code class="mono"><span class="term-prompt">$</span> whoami</code>
-              <code class="mono term-out">oscar.medina <span class="term-dim"># Hands-On Exec · AI Builder</span></code>
+              <code class="mono term-out">oscar.medina <span class="term-dim"># Principal Architect · Hands-On Exec</span></code>
               <code class="mono"><span class="term-prompt">$</span> stack --2026</code>
               <code class="mono term-out">Claude Code · Antigravity · Custom Skills &amp; Agents</code>
-              <code class="mono"><span class="term-prompt">$</span> fuel</code>
-              <code class="mono term-out">Fast skiing · Fast cars · Zero shortcuts</code>
+              <code class="mono"><span class="term-prompt">$</span> focus</code>
+              <code class="mono term-out">Multi-Cloud · Agentic Runtime Security · IaC</code>
             </div>
             <div class="portrait-links" aria-label="External profiles">
-              <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a href="https://github.com/sharepointoscar" target="_blank" rel="noopener noreferrer">GitHub</a>
-              <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer">Credly</a>
-              <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">@DevOpsOscar</a>
+              <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in new tab)</span></a>
+              <a href="https://github.com/sharepointoscar" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a>
+              <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer">Credly<span class="sr-only"> (opens in new tab)</span></a>
+              <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">@DevOpsOscar<span class="sr-only"> (opens in new tab)</span></a>
             </div>
           </div>
         </div>
@@ -169,11 +174,10 @@
           <!-- Era Filter Pills -->
           <div class="era-pills" id="eraPills" role="tablist" aria-label="Career eras"></div>
 
-          <!-- Interactive SVG Career Trajectory -->
+          <!-- Interactive SVG Career Trajectory (visual mirror of accessible #eraPills tablist) -->
           <div class="svg-stage-wrap">
-            <div class="svg-stage" id="svgStage" aria-label="Interactive 34-year career trajectory diagram">
-              <svg id="careerArcSvg" viewBox="0 0 1020 305" role="img" aria-labelledby="arcTitle">
-                <title id="arcTitle">Oscar Medina 34-Year Career Trajectory (1992–2026)</title>
+            <div class="svg-stage" id="svgStage" aria-hidden="true">
+              <svg id="careerArcSvg" viewBox="0 0 1020 305">
                 <defs>
                   <linearGradient id="arcGradient" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="var(--gold)" />
@@ -190,7 +194,7 @@
                 </defs>
               </svg>
             </div>
-            <p class="scroll-hint mono" aria-hidden="true">Scroll timeline horizontally →</p>
+            <p class="scroll-hint mono" aria-hidden="true">← Swipe timeline to explore 1992–2026</p>
           </div>
 
           <!-- Active Era Inspector -->
@@ -222,6 +226,7 @@
           <div class="surface proof-studio">
             <div class="pillar-list" id="pillarList" role="tablist" aria-label="Capability pillars"></div>
             <div class="pillar-detail" id="pillarDetail" role="tabpanel" tabindex="0"></div>
+            <div class="print-only all-pillars-print" id="allPillarsPrint"></div>
           </div>
 
           <!-- Verified Recognition & Credentials -->
@@ -232,10 +237,10 @@
               <div class="cred-pills" id="credPills"></div>
               <div class="cert-actions">
                 <button type="button" class="btn btn-sm btn-outline" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 (Apr 28, 2023)">View Certificate</button>
-                <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Credly Profile</a>
+                <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Credly Profile<span class="sr-only"> (opens in new tab)</span></a>
               </div>
             </div>
-            <button type="button" class="cert-thumb-btn" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 (Apr 28, 2023)" aria-label="Inspect HashiCorp AWS ISV Ambassador Certificate">
+            <button type="button" class="cert-thumb-btn" tabindex="-1" aria-hidden="true" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 (Apr 28, 2023)">
               <img src="assets/images/hashicorp-ambassador.jpg" alt="HashiCorp AWS ISV Ambassador Certificate #047" loading="lazy" />
             </button>
           </div>
@@ -321,7 +326,7 @@
             </div>
             <button type="button" class="btn btn-sm btn-secondary" data-lightbox="assets/images/fastest-laps.jpg" data-caption="Fastest Laps — Alpine Meadows 2023 vs. 2024 GPS telemetry &amp; Audi R8 gated manual">Inspect Full Telemetry Poster</button>
           </div>
-          <button type="button" class="telemetry-poster-btn" data-lightbox="assets/images/fastest-laps.jpg" data-caption="Fastest Laps — Alpine Meadows 2023 vs. 2024 GPS telemetry &amp; Audi R8 gated manual" aria-label="Open full-size Fastest Laps telemetry poster">
+          <button type="button" class="telemetry-poster-btn" tabindex="-1" aria-hidden="true" data-lightbox="assets/images/fastest-laps.jpg" data-caption="Fastest Laps — Alpine Meadows 2023 vs. 2024 GPS telemetry &amp; Audi R8 gated manual">
             <img src="assets/images/fastest-laps.jpg" alt="Fastest Laps — Alpine Meadows 2023 vs 2024 GPS ski telemetry and Audi R8 gated manual" loading="lazy" />
           </button>
         </div>
@@ -363,7 +368,7 @@
             <p>Whether it's an executive advisory conversation, a conference keynote, or a new project team intro — reach out directly or grab a ready-to-paste bio.</p>
           </div>
           <div class="closing-actions">
-            <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Connect on LinkedIn</a>
+            <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Connect on LinkedIn<span class="sr-only"> (opens in new tab)</span></a>
             <button id="closingCopyBioBtn" class="btn btn-outline" type="button">Copy Speaker Bio</button>
           </div>
         </div>
@@ -379,11 +384,12 @@
         <p class="footer-note">Oscar Medina (@DevOpsOscar) · California</p>
       </div>
       <div class="footer-links">
-        <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/sharepointoscar" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer">Credly</a>
-        <a href="https://www.devopsoscar.dev" target="_blank" rel="noopener noreferrer">devopsoscar.dev</a>
-        <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in new tab)</span></a>
+        <a href="https://github.com/sharepointoscar" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a>
+        <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer">Credly<span class="sr-only"> (opens in new tab)</span></a>
+        <a href="https://www.devopsoscar.dev" target="_blank" rel="noopener noreferrer">devopsoscar.dev<span class="sr-only"> (opens in new tab)</span></a>
+        <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">X / Twitter<span class="sr-only"> (opens in new tab)</span></a>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
       </div>
     </div>
   </footer>
