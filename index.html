@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,18 +19,17 @@
   <!-- Inline SVG Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%23fb923c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23f1f5f9'%3EOM%3C/text%3E%3C/svg%3E" />
 
-  <!-- Fonts -->
+  <!-- Fonts: Summit Trail Map Wayfinding Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/styles.css" />
   <script>
     (function () {
       try {
         var s = localStorage.getItem("om-theme");
-        var t = s || (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
-        document.documentElement.setAttribute("data-theme", t);
+        document.documentElement.setAttribute("data-theme", s || "light");
       } catch (e) {}
     })();
   </script>
@@ -90,11 +89,36 @@
   <main id="top">
     <div id="dataErrorBanner" class="container data-error hidden" role="alert"></div>
 
-    <!-- HERO SECTION -->
+    <!-- HERO SECTION (Alpine Summit Backdrop with Snow-Capped Ridges) -->
     <section class="hero section">
+      <!-- Layered Alpine Mountain & Snow-Cap SVG Backdrop -->
+      <div class="alpine-backdrop" aria-hidden="true">
+        <svg viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" focusable="false">
+          <!-- Subtle topographic contour arcs -->
+          <path d="M-40 120 Q 320 40, 720 110 T 1480 80" fill="none" stroke="var(--mtn-contour)" stroke-width="1" stroke-dasharray="4 6" />
+          <path d="M-40 165 Q 360 95, 760 155 T 1480 125" fill="none" stroke="var(--mtn-contour)" stroke-width="1" />
+          <!-- Distant Sierra ridgeline -->
+          <path d="M0 360 L0 235 L140 165 L265 210 L420 118 L570 198 L735 128 L890 195 L1080 96 L1245 178 L1365 130 L1440 168 L1440 360 Z" fill="var(--mtn-far)" />
+          <!-- Mid-ground alpine peaks -->
+          <path d="M0 360 L0 278 L110 218 L240 264 L390 156 L530 246 L680 176 L830 248 L1015 134 L1175 224 L1320 162 L1440 218 L1440 360 Z" fill="var(--mtn-mid)" />
+          <!-- Sunlit snow caps on mid-ground peaks -->
+          <path d="M390 156 L342 200 L372 194 L390 210 L414 192 L434 198 Z" fill="var(--mtn-snow)" />
+          <path d="M680 176 L640 212 L666 206 L682 218 L704 206 L718 212 Z" fill="var(--mtn-snow)" />
+          <path d="M1015 134 L956 188 L990 180 L1014 198 L1042 178 L1068 186 Z" fill="var(--mtn-snow)" />
+          <path d="M1320 162 L1278 200 L1304 194 L1322 206 L1344 194 L1362 198 Z" fill="var(--mtn-snow)" />
+          <!-- Foreground snow slope -->
+          <path d="M0 360 L0 314 L185 266 L360 302 L580 250 L790 296 L990 244 L1210 292 L1440 252 L1440 360 Z" fill="var(--mtn-near)" />
+          <!-- Foreground snow ridge highlights -->
+          <path d="M185 266 L136 290 L172 286 L192 296 L220 284 Z" fill="var(--mtn-snow)" opacity="0.85" />
+          <path d="M580 250 L524 278 L560 272 L584 284 L616 270 Z" fill="var(--mtn-snow)" opacity="0.85" />
+          <path d="M990 244 L936 272 L970 266 L994 278 L1026 264 Z" fill="var(--mtn-snow)" opacity="0.85" />
+        </svg>
+      </div>
+
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="helo-pill">
+            <span class="run-diamond" aria-hidden="true"></span>
             <span class="mono">HELO</span>
             <span class="pill-sep" aria-hidden="true">·</span>
             <span>34+ YEARS IN TECH</span>
@@ -213,9 +237,73 @@
       </div>
     </section>
 
-    <!-- DUAL-ALTITUDE PROOF: BOARDROOM → WORKING CODE -->
-    <section id="mastery" class="section section-band">
-      <div class="container">
+    <!-- DUAL-ALTITUDE PROOF: BOARDROOM → WORKING CODE (With Architectural Schematic Watermark) -->
+    <section id="mastery" class="section section-band section-arch">
+      <!-- Architectural Blueprint & Systems Schematic Watermark -->
+      <div class="arch-watermark" aria-hidden="true">
+        <svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <pattern id="archGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="var(--arch-line)" stroke-width="0.6" />
+            </pattern>
+          </defs>
+          <rect width="1200" height="640" fill="url(#archGrid)" opacity="0.55" />
+          <!-- Control Plane / Multi-Cloud / Runtime Security Schematic Nodes -->
+          <g fill="none" stroke="var(--arch-stroke)" stroke-width="1.2">
+            <!-- Outer system boundary -->
+            <rect x="44" y="42" width="1112" height="556" rx="4" stroke-dasharray="8 6" />
+            <!-- Left Control Plane Box -->
+            <rect x="88" y="96" width="230" height="128" rx="3" />
+            <line x1="88" y1="126" x2="318" y2="126" />
+            <!-- Center Identity & Policy Bus -->
+            <rect x="424" y="84" width="320" height="150" rx="3" />
+            <line x1="424" y1="116" x2="744" y2="116" />
+            <rect x="448" y="136" width="124" height="74" rx="2" stroke-dasharray="4 3" />
+            <rect x="596" y="136" width="124" height="74" rx="2" stroke-dasharray="4 3" />
+            <!-- Right Runtime / Agent Plane -->
+            <rect x="854" y="96" width="256" height="128" rx="3" />
+            <line x1="854" y1="126" x2="1110" y2="126" />
+            <!-- Bottom Multi-Cloud Fabric -->
+            <rect x="120" y="428" width="280" height="118" rx="3" />
+            <rect x="460" y="428" width="280" height="118" rx="3" />
+            <rect x="800" y="428" width="280" height="118" rx="3" />
+            <!-- Orthogonal Bus Routing -->
+            <path d="M 318 160 L 424 160" />
+            <path d="M 744 160 L 854 160" />
+            <path d="M 203 224 L 203 336 L 982 336 L 982 224" />
+            <path d="M 584 234 L 584 428" />
+            <path d="M 260 336 L 260 428" />
+            <path d="M 940 336 L 940 428" />
+            <!-- Node Junctions & Registration Crosshairs -->
+            <circle cx="318" cy="160" r="4" fill="var(--arch-stroke)" />
+            <circle cx="424" cy="160" r="4" fill="var(--arch-stroke)" />
+            <circle cx="744" cy="160" r="4" fill="var(--arch-stroke)" />
+            <circle cx="854" cy="160" r="4" fill="var(--arch-stroke)" />
+            <circle cx="584" cy="336" r="5" fill="var(--arch-stroke)" />
+            <circle cx="260" cy="336" r="4" fill="var(--arch-stroke)" />
+            <circle cx="940" cy="336" r="4" fill="var(--arch-stroke)" />
+            <!-- Drafting Dimension Ticks -->
+            <path d="M 60 60 L 76 60 M 68 52 L 68 68" />
+            <path d="M 1124 60 L 1140 60 M 1132 52 L 1132 68" />
+            <path d="M 60 580 L 76 580 M 68 572 L 68 588" />
+            <path d="M 1124 580 L 1140 580 M 1132 572 L 1132 588" />
+          </g>
+          <!-- Faint Blueprint Callout Labels -->
+          <g font-family="JetBrains Mono, monospace" font-size="11" fill="var(--arch-stroke)" letter-spacing="1.4">
+            <text x="102" y="116">FIG 01 · CONTROL PLANE</text>
+            <text x="438" y="106">FIG 02 · IDENTITY &amp; POLICY BUS</text>
+            <text x="460" y="176">SPIFFE / mTLS</text>
+            <text x="610" y="176">JIT / CIBA</text>
+            <text x="868" y="116">FIG 03 · AGENTIC RUNTIME</text>
+            <text x="136" y="456">AWS LANDING ZONE</text>
+            <text x="476" y="456">AZURE FABRIC</text>
+            <text x="816" y="456">GCP WORKLOADS</text>
+            <text x="860" y="576">ARCH-SPEC // REV 34.0 // PRINCIPAL SYSTEMS</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container arch-content">
         <div class="section-header">
           <h2>Boardroom Strategy to Working Code</h2>
           <p class="section-sub">No self-graded percentages — select any capability to compare executive strategy side-by-side with concrete hands-on proof.</p>

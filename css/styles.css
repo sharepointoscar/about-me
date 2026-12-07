@@ -1,21 +1,71 @@
 /* ==========================================================================
    Oscar Medina — 34-Year Career Bio & Interactive Infographic
-   Motorsport-Editorial Dark + High-Contrast Light Theme (WCAG AA Verified)
+   World: Summit Trail Map & Lift-Board (Bluebird Light + Night-Ski Dark)
    ========================================================================== */
 
-:root {
-  --bg: #0b0f17;
-  --bg-band: #0f1522;
-  --bg-surface: #131b2b;
-  --bg-elevated: #192338;
-  --border: rgba(148, 163, 184, 0.2);
-  --border-strong: rgba(148, 163, 184, 0.36);
+:root,
+[data-theme="light"] {
+  --bg: #f4f7fb;
+  --bg-band: #e9eff7;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --border: #cbd5e1;
+  --border-strong: #94a3b8;
+
+  --text: #0d131c;
+  --text-secondary: #263244;
+  --text-muted: #475569;
+
+  /* Alpine cobalt + safety orange + verified WCAG AA >= 4.5:1 tokens */
+  --cyan: #0057b8;
+  --cyan-soft: rgba(0, 87, 184, 0.10);
+  --orange: #b53808;
+  --orange-soft: rgba(181, 56, 8, 0.09);
+  --gold: #854d0e;
+  --gold-soft: rgba(133, 77, 14, 0.10);
+  --violet: #5b21b6;
+  --violet-soft: rgba(91, 33, 182, 0.10);
+  --emerald: #047857;
+  --emerald-soft: rgba(4, 120, 87, 0.10);
+
+  --btn-primary-bg: #0057b8;
+  --btn-primary-text: #ffffff;
+  --pill-active-bg: #0d131c;
+  --pill-active-text: #ffffff;
+
+  /* Alpine mountain backdrop & architectural blueprint watermark tokens */
+  --mtn-far: #dce6f4;
+  --mtn-mid: #c5d5ea;
+  --mtn-near: #eef3fa;
+  --mtn-snow: #ffffff;
+  --mtn-contour: rgba(0, 87, 184, 0.18);
+  --arch-line: rgba(0, 87, 184, 0.14);
+  --arch-stroke: rgba(13, 19, 28, 0.16);
+
+  --shadow: 0 10px 28px rgba(13, 19, 28, 0.07);
+  --radius-lg: 8px;
+  --radius-md: 6px;
+  --radius-sm: 4px;
+
+  --font-display: 'Barlow Condensed', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0b111a;
+  --bg-band: #101826;
+  --bg-surface: #152033;
+  --bg-elevated: #1b283f;
+  --border: rgba(148, 163, 184, 0.22);
+  --border-strong: rgba(148, 163, 184, 0.38);
 
   --text: #f1f5f9;
   --text-secondary: #cbd5e1;
   --text-muted: #94a3b8;
 
-  /* Gulf Racing cyan + orange accents, WCAG AA >= 4.5:1 on dark surfaces */
   --cyan: #38bdf8;
   --cyan-soft: rgba(56, 189, 248, 0.14);
   --orange: #fb923c;
@@ -32,50 +82,17 @@
   --pill-active-bg: #38bdf8;
   --pill-active-text: #06131f;
 
-  --shadow: 0 18px 42px rgba(0, 0, 0, 0.38);
-  --radius-lg: 16px;
-  --radius-md: 12px;
-  --radius-sm: 8px;
+  --mtn-far: #132035;
+  --mtn-mid: #1a2a44;
+  --mtn-near: #0e1624;
+  --mtn-snow: rgba(226, 232, 240, 0.24);
+  --mtn-contour: rgba(56, 189, 248, 0.16);
+  --arch-line: rgba(56, 189, 248, 0.12);
+  --arch-stroke: rgba(148, 163, 184, 0.18);
 
-  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --shadow: 0 18px 42px rgba(0, 0, 0, 0.42);
 
   color-scheme: dark;
-}
-
-[data-theme="light"] {
-  --bg: #f8f9fb;
-  --bg-band: #f1f4f9;
-  --bg-surface: #ffffff;
-  --bg-elevated: #f8fafc;
-  --border: rgba(15, 23, 42, 0.12);
-  --border-strong: rgba(15, 23, 42, 0.26);
-
-  --text: #0f172a;
-  --text-secondary: #334155;
-  --text-muted: #475569;
-
-  /* Darkened light-mode accents: all >= 4.6:1 on #fff and soft tints */
-  --cyan: #0369a1;
-  --cyan-soft: rgba(3, 105, 161, 0.10);
-  --orange: #b53808;
-  --orange-soft: rgba(181, 56, 8, 0.09);
-  --gold: #854d0e;
-  --gold-soft: rgba(133, 77, 14, 0.10);
-  --violet: #6d28d9;
-  --violet-soft: rgba(109, 40, 217, 0.10);
-  --emerald: #047857;
-  --emerald-soft: rgba(4, 120, 87, 0.10);
-
-  --btn-primary-bg: #0369a1;
-  --btn-primary-text: #ffffff;
-  --pill-active-bg: #0369a1;
-  --pill-active-text: #ffffff;
-
-  --shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
-
-  color-scheme: light;
 }
 
 /* Theme-aware Era tone helpers (all pass WCAG AA in dark & light) */
@@ -193,15 +210,52 @@ a[target="_blank"]:not(.oss-card):not(.note-card)::after {
   color: var(--text);
 }
 
-/* Header */
+/* Header — Obsidian Lift-Board Signage Bar */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: color-mix(in srgb, var(--bg) 92%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
+  background: #0d131c;
+  color: #f8fafc;
+  border-bottom: 4px solid #e85d04;
+}
+
+.site-header .brand {
+  color: #f8fafc;
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.site-header .brand-tag {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.16);
+}
+
+.site-header .nav-links a {
+  color: #cbd5e1;
+}
+
+.site-header .nav-links a:hover,
+.site-header .nav-links a.active {
+  color: #38bdf8;
+}
+
+.site-header .nav-links a.active {
+  border-bottom-color: #e85d04;
+}
+
+.site-header .btn-outline,
+.site-header .icon-btn {
+  color: #f8fafc;
+  border-color: #334155;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.site-header .btn-outline:hover,
+.site-header .icon-btn:hover {
+  border-color: #38bdf8;
+  color: #38bdf8;
 }
 
 .header-inner {
@@ -440,8 +494,9 @@ h1, h2, h3 {
 }
 
 h2 {
-  font-size: clamp(1.75rem, 2.9vw, 2.35rem);
-  letter-spacing: -0.025em;
+  font-size: clamp(2rem, 3.4vw, 2.85rem);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
   margin-bottom: 10px;
 }
 
@@ -458,10 +513,40 @@ h2 {
   box-shadow: var(--shadow);
 }
 
-/* Hero */
+/* Hero — Layered Snow-Capped Alpine Mountain Backdrop */
 .hero {
+  position: relative;
+  overflow: hidden;
   padding-top: 56px;
-  padding-bottom: 52px;
+  padding-bottom: 56px;
+}
+
+.alpine-backdrop {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 360px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.alpine-backdrop svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.run-diamond {
+  width: 9px;
+  height: 9px;
+  background: #e85d04;
+  transform: rotate(45deg);
+  display: inline-block;
+  flex-shrink: 0;
 }
 
 .hero-grid {
@@ -482,15 +567,15 @@ h2 {
 .helo-pill {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 9px;
   padding: 6px 14px;
-  border-radius: 999px;
-  background: var(--cyan-soft);
-  border: 1px solid color-mix(in srgb, var(--cyan) 32%, transparent);
-  color: var(--cyan);
+  border-radius: 4px;
+  background: #0d131c;
+  border: 1px solid #0d131c;
+  color: #f8fafc;
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   margin-bottom: 18px;
 }
 
@@ -499,16 +584,21 @@ h2 {
 }
 
 .hero-title {
-  font-size: clamp(2.45rem, 4.6vw, 3.65rem);
-  letter-spacing: -0.03em;
+  font-size: clamp(3.1rem, 5.8vw, 4.9rem);
+  line-height: 0.94;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
   margin-bottom: 18px;
 }
 
 .hero-accent {
   display: block;
-  margin-top: 8px;
-  font-size: clamp(1.25rem, 2.1vw, 1.6rem);
-  font-weight: 600;
+  margin-top: 12px;
+  font-family: var(--font-body);
+  font-size: clamp(1.15rem, 1.9vw, 1.45rem);
+  text-transform: none;
+  letter-spacing: -0.01em;
+  font-weight: 700;
   color: var(--cyan);
 }
 
@@ -626,7 +716,7 @@ h2 {
   text-decoration: underline;
 }
 
-/* KPI Strip (clean tabular layout, no accent top stripes) */
+/* KPI Strip — Trail-Map Elevation Markers */
 .kpi-strip {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -636,8 +726,9 @@ h2 {
 .kpi-card {
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 18px 16px;
+  border-top: 3px solid var(--cyan);
+  border-radius: var(--radius-sm);
+  padding: 16px 16px;
   transition: border-color 0.2s ease;
 }
 
@@ -972,7 +1063,30 @@ h2 {
   margin-bottom: 6px;
 }
 
-/* Dual-Altitude Proof Studio (Replaces synthetic 98/97 Radar) */
+/* Dual-Altitude Proof Studio + Architectural Schematic Watermark */
+.section-arch {
+  position: relative;
+  overflow: hidden;
+}
+
+.arch-watermark {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.arch-watermark svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.arch-content {
+  position: relative;
+  z-index: 1;
+}
+
 .mastery-grid {
   display: grid;
   grid-template-columns: 1.35fr 0.85fr;
@@ -1955,7 +2069,7 @@ h2 {
   .site-header, .skip-link, .header-actions, .hero-cta, .bio-toolbar,
   .era-pills, .era-nav, .pillar-list, .cert-actions, .telemetry-copy .btn,
   .family-strip .btn, .filter-bar, .scroll-hint, .closing-cta, .lightbox,
-  .toast, #eraInspector, #pillarDetail {
+  .toast, #eraInspector, #pillarDetail, .alpine-backdrop, .arch-watermark {
     display: none !important;
   }
 

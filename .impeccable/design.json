@@ -1,0 +1,39 @@
+{
+  "schema": "impeccable:design-sidecar 1",
+  "world": "summit-trail-map-lift-board",
+  "seed": "2b2fbec4a2bf9041",
+  "defaultTheme": "light",
+  "themes": {
+    "light": {
+      "name": "Bluebird Summit",
+      "bg": "#f4f7fb",
+      "bgBand": "#e9eff7",
+      "surface": "#ffffff",
+      "text": "#0d131c",
+      "primary": "#0057b8",
+      "accent": "#b53808",
+      "headerBar": "#0d131c",
+      "headerRule": "#e85d04"
+    },
+    "dark": {
+      "name": "Night Skiing",
+      "bg": "#0b111a",
+      "bgBand": "#101826",
+      "surface": "#152033",
+      "text": "#f1f5f9",
+      "primary": "#38bdf8",
+      "accent": "#fb923c"
+    }
+  },
+  "motifs": {
+    "hero": "Layered snow-capped alpine mountain range with topographic contour lines (.alpine-backdrop)",
+    "mastery": "Architectural control-plane, identity-bus, and multi-cloud schematic watermark (.arch-watermark)"
+  },
+  "accessibility": {
+    "wcagLevel": "AA",
+    "verifiedPairs": 27,
+    "minObservedRatio": 4.78,
+    "printSafe": true,
+    "reducedMotionSupported": true
+  }
+}

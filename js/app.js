@@ -62,8 +62,7 @@
 
   function initTheme() {
     const saved = readStorage("om-theme");
-    const prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
-    const initial = saved || (prefersLight ? "light" : "dark");
+    const initial = saved || "light";
     applyTheme(initial);
 
     $("#themeToggle")?.addEventListener("click", () => {
