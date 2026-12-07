@@ -759,7 +759,30 @@ h2 {
   line-height: 1.38;
 }
 
-/* Bio Studio (Borderless Editorial Layout inside tinted band) */
+/* Bio Studio (Borderless Editorial Layout + Optical Four-Lens Watermark) */
+.section-lens {
+  position: relative;
+  overflow: hidden;
+}
+
+.lens-watermark {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.lens-watermark svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.lens-content {
+  position: relative;
+  z-index: 1;
+}
+
 .bio-studio {
   max-width: 920px;
 }
@@ -2069,7 +2092,7 @@ h2 {
   .site-header, .skip-link, .header-actions, .hero-cta, .bio-toolbar,
   .era-pills, .era-nav, .pillar-list, .cert-actions, .telemetry-copy .btn,
   .family-strip .btn, .filter-bar, .scroll-hint, .closing-cta, .lightbox,
-  .toast, #eraInspector, #pillarDetail, .alpine-backdrop, .arch-watermark {
+  .toast, #eraInspector, #pillarDetail, .alpine-backdrop, .lens-watermark, .arch-watermark {
     display: none !important;
   }
 
