@@ -93,25 +93,38 @@
     <section class="hero section">
       <!-- Layered Alpine Mountain & Snow-Cap SVG Backdrop -->
       <div class="alpine-backdrop" aria-hidden="true">
-        <svg viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" focusable="false">
-          <!-- Subtle topographic contour arcs -->
-          <path d="M-40 120 Q 320 40, 720 110 T 1480 80" fill="none" stroke="var(--mtn-contour)" stroke-width="1" stroke-dasharray="4 6" />
-          <path d="M-40 165 Q 360 95, 760 155 T 1480 125" fill="none" stroke="var(--mtn-contour)" stroke-width="1" />
-          <!-- Distant Sierra ridgeline -->
-          <path d="M0 360 L0 235 L140 165 L265 210 L420 118 L570 198 L735 128 L890 195 L1080 96 L1245 178 L1365 130 L1440 168 L1440 360 Z" fill="var(--mtn-far)" />
-          <!-- Mid-ground alpine peaks -->
-          <path d="M0 360 L0 278 L110 218 L240 264 L390 156 L530 246 L680 176 L830 248 L1015 134 L1175 224 L1320 162 L1440 218 L1440 360 Z" fill="var(--mtn-mid)" />
-          <!-- Sunlit snow caps on mid-ground peaks -->
-          <path d="M390 156 L342 200 L372 194 L390 210 L414 192 L434 198 Z" fill="var(--mtn-snow)" />
-          <path d="M680 176 L640 212 L666 206 L682 218 L704 206 L718 212 Z" fill="var(--mtn-snow)" />
-          <path d="M1015 134 L956 188 L990 180 L1014 198 L1042 178 L1068 186 Z" fill="var(--mtn-snow)" />
-          <path d="M1320 162 L1278 200 L1304 194 L1322 206 L1344 194 L1362 198 Z" fill="var(--mtn-snow)" />
-          <!-- Foreground snow slope -->
-          <path d="M0 360 L0 314 L185 266 L360 302 L580 250 L790 296 L990 244 L1210 292 L1440 252 L1440 360 Z" fill="var(--mtn-near)" />
-          <!-- Foreground snow ridge highlights -->
-          <path d="M185 266 L136 290 L172 286 L192 296 L220 284 Z" fill="var(--mtn-snow)" opacity="0.85" />
-          <path d="M580 250 L524 278 L560 272 L584 284 L616 270 Z" fill="var(--mtn-snow)" opacity="0.85" />
-          <path d="M990 244 L936 272 L970 266 L994 278 L1026 264 Z" fill="var(--mtn-snow)" opacity="0.85" />
+        <svg viewBox="0 0 1440 620" preserveAspectRatio="xMidYMax slice" focusable="false">
+          <!-- High-altitude topographic contour arcs -->
+          <path d="M-40 120 Q 340 28, 740 112 T 1480 68" fill="none" stroke="var(--mtn-contour)" stroke-width="1" stroke-dasharray="5 7" />
+          <path d="M-40 185 Q 380 98, 780 175 T 1480 132" fill="none" stroke="var(--mtn-contour)" stroke-width="1" />
+          <!-- Distant Sierra ridgeline (sweeping high behind Hero & framing Portrait) -->
+          <path d="M0 620 L0 250 L95 148 L225 268 L365 186 L505 288 L645 198 L770 118 L925 232 L1120 142 L1255 210 L1365 96 L1440 162 L1440 620 Z" fill="var(--mtn-far)" />
+          <!-- Distant sunlit snow caps -->
+          <path d="M95 148 L52 198 L82 190 L98 206 L122 188 L144 196 Z" fill="var(--mtn-snow)" opacity="0.88" />
+          <path d="M770 118 L718 178 L752 168 L774 188 L802 166 L830 176 Z" fill="var(--mtn-snow)" opacity="0.92" />
+          <path d="M1365 96 L1312 158 L1346 148 L1368 168 L1398 146 L1422 156 Z" fill="var(--mtn-snow)" opacity="0.92" />
+
+          <!-- Mid-ground dramatic alpine peaks (clearly visible above KPI strip) -->
+          <path d="M0 620 L0 336 L145 218 L295 338 L475 248 L605 336 L748 182 L895 316 L1065 206 L1220 310 L1340 178 L1440 258 L1440 620 Z" fill="var(--mtn-mid)" />
+          <!-- Shaded leeward facets for crisp 3D alpine relief -->
+          <path d="M145 218 L295 338 L178 360 L145 218 Z" fill="var(--mtn-shadow)" opacity="0.45" />
+          <path d="M475 248 L605 336 L502 356 L475 248 Z" fill="var(--mtn-shadow)" opacity="0.42" />
+          <path d="M748 182 L895 316 L776 340 L748 182 Z" fill="var(--mtn-shadow)" opacity="0.5" />
+          <path d="M1065 206 L1220 310 L1094 334 L1065 206 Z" fill="var(--mtn-shadow)" opacity="0.45" />
+          <path d="M1340 178 L1440 258 L1368 320 L1340 178 Z" fill="var(--mtn-shadow)" opacity="0.5" />
+
+          <!-- Bright sunlit snow caps on mid-ground peaks -->
+          <path d="M145 218 L88 272 L124 264 L148 282 L176 260 L204 270 Z" fill="var(--mtn-snow)" />
+          <path d="M475 248 L422 294 L456 286 L478 302 L506 284 L528 292 Z" fill="var(--mtn-snow)" />
+          <path d="M748 182 L682 252 L722 240 L750 264 L784 238 L818 248 Z" fill="var(--mtn-snow)" />
+          <path d="M1065 206 L1006 264 L1042 254 L1068 274 L1098 252 L1126 262 Z" fill="var(--mtn-snow)" />
+          <path d="M1340 178 L1280 240 L1316 230 L1344 252 L1374 228 L1402 238 Z" fill="var(--mtn-snow)" />
+
+          <!-- Lower foreground snow ridge & glacier basin -->
+          <path d="M0 620 L0 426 L210 356 L410 416 L640 342 L860 408 L1095 340 L1295 404 L1440 352 L1440 620 Z" fill="var(--mtn-near)" />
+          <path d="M210 356 L152 388 L192 380 L218 394 L254 378 Z" fill="var(--mtn-snow)" opacity="0.92" />
+          <path d="M640 342 L578 378 L618 370 L646 386 L684 368 Z" fill="var(--mtn-snow)" opacity="0.92" />
+          <path d="M1095 340 L1034 376 L1074 368 L1102 384 L1138 366 Z" fill="var(--mtn-snow)" opacity="0.92" />
         </svg>
       </div>
 
