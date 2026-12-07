@@ -28,7 +28,8 @@
   "motifs": {
     "hero": "Layered snow-capped alpine mountain range with topographic contour lines (.alpine-backdrop)",
     "bio": "Precision optical four-lens aperture and prism refraction schematic (.lens-watermark)",
-    "mastery": "Architectural control-plane, identity-bus, and multi-cloud schematic watermark (.arch-watermark)"
+    "mastery": "Architectural control-plane, identity-bus, and multi-cloud schematic watermark (.arch-watermark)",
+    "impact": "Global meridian, azimuthal compass rose, and delivery-arc telemetry watermark (.impact-watermark)"
   },
   "accessibility": {
     "wcagLevel": "AA",
