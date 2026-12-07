@@ -137,7 +137,7 @@ window.CAREER_DATA = {
         "Web Developer — Securant Technologies (2001, acquired by RSA Security)"
       ],
       highlights: [
-        "Engineered consumer credit-reporting e-commerce and B2B affiliate apps at QSpace.com using UNIX, Java, XSL/XML, and Netscape Enterprise Server server-side JavaScript.",
+        "Engineered an early Credit Karma–style consumer credit-reporting e-commerce and B2B affiliate platform at QSpace.com using UNIX, Java, XSL/XML, and Netscape Enterprise Server server-side JavaScript.",
         "Built secure publishing extranets and CMS personalization at Securant Technologies — the SSO encryption pioneer that advised the producers of Swordfish and was acquired by RSA Security."
       ],
       stack: ["UNIX", "Java", "Server-Side JS", "XML / XSL", "SSO & Identity", "CMS"]
