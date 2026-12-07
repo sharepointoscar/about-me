@@ -389,9 +389,62 @@
       </div>
     </section>
 
-    <!-- SIGNATURE ACCOMPLISHMENTS & PROOF POINTS -->
-    <section id="impact" class="section">
-      <div class="container">
+    <!-- SIGNATURE ACCOMPLISHMENTS & PROOF POINTS (With Global Meridian & Delivery-Arc Watermark) -->
+    <section id="impact" class="section section-impact">
+      <!-- Global Meridian, Compass Rose & Delivery-Arc Watermark -->
+      <div class="impact-watermark" aria-hidden="true">
+        <svg viewBox="0 0 1200 760" preserveAspectRatio="xMidYMin meet" focusable="false">
+          <!-- Latitude & Meridian Drafting Grid -->
+          <g fill="none" stroke="var(--arch-line)" stroke-width="0.8">
+            <line x1="0" y1="120" x2="1200" y2="120" stroke-dasharray="5 7" />
+            <line x1="0" y1="260" x2="1200" y2="260" stroke-dasharray="5 7" />
+            <line x1="0" y1="440" x2="1200" y2="440" stroke-dasharray="5 7" />
+            <line x1="0" y1="620" x2="1200" y2="620" stroke-dasharray="5 7" />
+            <line x1="220" y1="0" x2="220" y2="760" stroke-dasharray="4 8" />
+            <line x1="600" y1="0" x2="600" y2="760" stroke-dasharray="4 8" />
+            <line x1="980" y1="0" x2="980" y2="760" stroke-dasharray="4 8" />
+          </g>
+          <!-- Azimuthal Globe & Compass Rose (anchored top-right, balancing section header) -->
+          <g fill="none" stroke="var(--arch-stroke)" stroke-width="1.15">
+            <circle cx="980" cy="175" r="148" />
+            <circle cx="980" cy="175" r="112" stroke-dasharray="8 5" />
+            <circle cx="980" cy="175" r="68" />
+            <!-- Elliptical Meridians & Parallels -->
+            <ellipse cx="980" cy="175" rx="68" ry="148" />
+            <ellipse cx="980" cy="175" rx="148" ry="52" stroke-dasharray="5 4" />
+            <line x1="818" y1="175" x2="1142" y2="175" />
+            <line x1="980" y1="13" x2="980" y2="337" />
+            <!-- Great-Circle Delivery Arcs across Global Regions -->
+            <path d="M 862 162 Q 912 96 962 146" stroke-dasharray="5 4" />
+            <path d="M 862 162 Q 870 218 912 224" stroke-dasharray="5 4" />
+            <path d="M 912 224 Q 980 144 1068 194" stroke-dasharray="5 4" />
+            <path d="M 962 146 Q 1028 112 1068 194" stroke-dasharray="5 4" />
+            <path d="M 740 175 Q 800 120 862 162" stroke-dasharray="4 5" />
+            <!-- Regional Delivery Beacon Nodes -->
+            <circle cx="862" cy="162" r="4" fill="var(--arch-stroke)" />
+            <circle cx="862" cy="162" r="10" />
+            <circle cx="962" cy="146" r="3.8" fill="var(--arch-stroke)" />
+            <circle cx="912" cy="224" r="3.8" fill="var(--arch-stroke)" />
+            <circle cx="1068" cy="194" r="4.2" fill="var(--arch-stroke)" />
+            <circle cx="1068" cy="194" r="10" />
+            <!-- Registration Crosshairs -->
+            <path d="M 48 48 L 64 48 M 56 40 L 56 56" />
+            <path d="M 1136 48 L 1152 48 M 1144 40 L 1144 56" />
+            <path d="M 48 708 L 64 708 M 56 700 L 56 716" />
+            <path d="M 1136 708 L 1152 708 M 1144 700 L 1144 716" />
+          </g>
+          <!-- Faint Global Impact Telemetry Callouts -->
+          <g font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--arch-stroke)" letter-spacing="1.3">
+            <text x="802" y="150">US-W</text>
+            <text x="974" y="142">EMEA</text>
+            <text x="870" y="244">LATAM</text>
+            <text x="1084" y="198">APAC</text>
+            <text x="804" y="346">GLOBAL REACH // 91+ DELIVERIES // 25+ F500</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container impact-content">
         <div class="section-header">
           <h2>Signature Accomplishments &amp; Public Work</h2>
           <p class="section-sub">Filter by focus area to explore agentic harnesses, workshops, validated designs, talks, and enterprise transformations.</p>
