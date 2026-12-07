@@ -65,7 +65,7 @@ window.CAREER_DATA = {
       paragraphs: [
         "Oscar Medina is a Principal & Senior Hands-On Architect, executive advisor, author, and speaker with more than 34 years of experience designing and shipping enterprise systems across AWS, Microsoft Azure, and Google Cloud. Never boxed into a single title, he moves fluently between boardroom strategy and hands-on architecture — turning business priorities into resilient systems that hold up on day two.",
         "Today, his work spans both halves of practical AI adoption: accelerating software delivery with modern agentic tools like Claude Code and Google Antigravity — layered with custom harnesses, reusable skills, and specialized agents he has built — and securing those autonomous systems with Agentic Runtime Security across non-human identities, least-privilege credentials, policy guardrails, and runtime observability.",
-        "Across three decades spanning hyperscalers, Big Four advisory, global consulting, and founding his own firm, Oscar has helped 25+ Fortune 500 organizations modernize without losing their footing. Off the clock, he keeps the same bias for precision and momentum — fueled by fast skiing and fast cars."
+        'Across three decades spanning hyperscalers, Big Four advisory, global consulting, and founding his own firm, Oscar has helped 25+ Fortune 500 organizations modernize without losing their footing. Off the clock, he keeps the same bias for precision and momentum — <a href="#beyond">fueled by fast skiing and fast cars</a>.'
       ]
     },
     builder: {
