@@ -26,38 +26,32 @@ window.CAREER_DATA = {
 
   kpis: [
     {
-      value: 34,
-      suffix: "+",
+      value: "34+",
       label: "Years in Technology",
       detail: "1992–2026 · Art & Code to Agentic AI"
     },
     {
-      value: 3,
-      suffix: "",
+      value: "3",
       label: "Major Hyperscalers",
       detail: "AWS · Microsoft Azure · Google Cloud"
     },
     {
-      value: 91,
-      suffix: "",
+      value: "91",
       label: "Global EKS Workshops",
       detail: "4.7/5 CSAT · 16 contributors in 6 countries"
     },
     {
-      value: 1900,
-      suffix: "+",
+      value: "1,900+",
       label: "LATAM Immersion Registrants",
       detail: "670+ live attendees · 4.69 CSAT"
     },
     {
-      value: 4,
-      suffix: "",
+      value: "4",
       label: "Published Tech Books",
       detail: "Apress · Manning · Wrox"
     },
     {
-      value: 25,
-      suffix: "+",
+      value: "25+",
       label: "Fortune 500s Advised",
       detail: "Finance · Healthcare · Aerospace · Retail"
     }
@@ -114,9 +108,9 @@ window.CAREER_DATA = {
       endYear: 1998,
       title: "Design Foundations & Self-Taught Engineering",
       tagline: "Where visual craft met software engineering.",
-      color: "#f4c95d",
-      svgX: 90,
-      svgY: 220,
+      tone: "gold",
+      svgX: 95,
+      svgY: 226,
       roles: [
         "Academy of Art University, San Francisco (Art Foundation & Digital Arts, 1994–1996)",
         "Self-Taught Programmer & Web Designer (1998)"
@@ -135,9 +129,9 @@ window.CAREER_DATA = {
       endYear: 2001,
       title: "Dot-Com Pioneers: UNIX, Java & Early Identity Security",
       tagline: "Shipping production e-commerce & SSO platforms before 'cloud' had a name.",
-      color: "#ff8c42",
-      svgX: 255,
-      svgY: 165,
+      tone: "orange",
+      svgX: 260,
+      svgY: 190,
       roles: [
         "Webmaster & Developer — QSpace.com (1998–2001, acquired by iHomes.com)",
         "Web Developer — Securant Technologies (2001, acquired by RSA Security)"
@@ -156,9 +150,9 @@ window.CAREER_DATA = {
       endYear: 2018,
       title: "Microsoft Consulting, Boutique Firm Founder & Fortune 500 Scale",
       tagline: "16 years scaling global enterprises, founding startups, and authoring 3 books.",
-      color: "#00b4d8",
+      tone: "cyan",
       svgX: 430,
-      svgY: 115,
+      svgY: 154,
       roles: [
         "Consultant & TSP — Microsoft Corporation (MCS 2005–2007, 2008–2010, 2016)",
         "Owner & Principal Consultant — SharePointAce Consulting Group (2008–2018)",
@@ -179,9 +173,9 @@ window.CAREER_DATA = {
       endYear: 2020,
       title: "Open Source Evangelism & Kubernetes-Native CI/CD",
       tagline: "Taking GitOps and Jenkins X to stages across San Francisco, Lisbon & China.",
-      color: "#38d9a9",
-      svgX: 605,
-      svgY: 150,
+      tone: "emerald",
+      svgX: 600,
+      svgY: 120,
       roles: [
         "Developer Advocate (Jenkins X) — CloudBees (Mar 2019 – Aug 2020)",
         "Contributing Author — GitOps and Kubernetes (Manning)"
@@ -201,9 +195,9 @@ window.CAREER_DATA = {
       endYear: 2025,
       title: "Hyperscaler Architecture, EKS Blueprints & Generative AI",
       tagline: "Scaling Kubernetes, Terraform, and GenAI across AWS ProServe worldwide.",
-      color: "#ff9f1c",
-      svgX: 775,
-      svgY: 95,
+      tone: "amber",
+      svgX: 765,
+      svgY: 88,
       roles: [
         "Sr. Cloud Architect | DevOps Leader | AI Practitioner — Amazon Web Services (Sep 2020 – Apr 2025)",
         "Global DevOps PFC Leader · Containers TFC Ambassador · HashiCorp AWS ISV Ambassador (#047)"
@@ -223,16 +217,16 @@ window.CAREER_DATA = {
       endYear: 2026,
       title: "Agentic Engineering, Custom AI Harnesses & Runtime Security",
       tagline: "Building with autonomous agents every day — and engineering the guardrails that keep them safe in production.",
-      color: "#7c5cff",
+      tone: "violet",
       svgX: 920,
-      svgY: 66,
+      svgY: 56,
       roles: [
         "Hands-On Executive Advisor & Multi-Cloud AI Practitioner (2025 – Present)",
         "Builder of Custom Agent Harnesses, Skills & Cross-Agent Workflows (Claude Code & Google Antigravity)",
         "Continuous Delivery Foundation (CDF) Ambassador · AWS Certified AI Practitioner (2025–2028)"
       ],
       highlights: [
-        "Built custom harnesses, reusable workflow skills (agent-workflow-skills), and specialized subagents shared across Claude Code and Google Antigravity — turning repeatable engineering discipline into daily AI velocity.",
+        "Built custom harnesses, reusable workflow skills (agent-workflow-skills), and specialized subagents shared directly across Claude Code and Google Antigravity — turning repeatable engineering discipline into daily AI velocity.",
         "Designed and delivered hands-on Agentic Runtime Security workshops across AWS and multi-cloud — combining SPIFFE/mTLS machine identity, Vault dynamic JIT credentials, ceiling policies, and OAuth/CIBA consent workflows (delivered at IBM TechXchange 2026 and doubled venue capacity in Singapore).",
         "Published multi-cloud AI security guidance (including Azure Ignite agentic runtime patterns, serverless Strands/MCP agents, and AWS/Azure Landing Zones) and co-hosted the IDC & AWS 'Day 2 on AWS' executive roundtable."
       ],
@@ -244,56 +238,62 @@ window.CAREER_DATA = {
     {
       id: "agentic-security",
       label: "Agentic Engineering & Security",
-      shortLabel: "Agentic AI\n& Security",
-      strategy: 96,
-      handsOn: 96,
-      summary:
-        "Pairing daily hands-on AI engineering (Claude Code, Google Antigravity, custom harnesses, skills & agents) with production Agentic Runtime Security — SPIFFE/mTLS, dynamic JIT credentials, Vault, OAuth/CIBA consent, and MCP."
+      tag: "AI Velocity + Guardrails",
+      boardroom:
+        "Co-hosted the IDC & AWS 'Day 2 on AWS' executive roundtable on governing Non-Human Identities (NHIs) and published multi-cloud agentic runtime security blueprints across AWS and Azure.",
+      handsOn:
+        "Daily builder inside Claude Code & Google Antigravity with custom harnesses, skills (agent-workflow-skills), and subagents — paired with SPIFFE/mTLS, Vault dynamic JIT credentials, OAuth/CIBA consent, and MCP.",
+      proof: "IBM TechXchange 2026 · 2x capacity in Singapore · agent-workflow-skills"
     },
     {
       id: "multicloud-iac",
       label: "Multi-Cloud & IaC",
-      shortLabel: "Multi-Cloud\n& IaC",
-      strategy: 98,
-      handsOn: 97,
-      summary:
-        "Enterprise Landing Zones and Policy-as-Code governance across AWS, Microsoft Azure, and Google Cloud using HCP Terraform, Sentinel, CDKTF, Ansible, and Packer."
+      tag: "AWS · Azure · GCP",
+      boardroom:
+        "Advised C-suite leaders at Honeywell, Centene, Kaiser Permanente, and PNC Bank on multi-account cloud governance, compliance guardrails, and platform operating models.",
+      handsOn:
+        "Authored the official AWS Landing Zones with HCP as the Control Plane (HVD), built Terraform + Sentinel policy libraries, and automated 50+ Azure subscriptions with Terraform & Ansible.",
+      proof: "AWS Landing Zones HVD · 50+ Azure subscriptions automated"
     },
     {
       id: "k8s-platform",
       label: "Kubernetes & GitOps",
-      shortLabel: "Kubernetes\n& GitOps",
-      strategy: 94,
-      handsOn: 96,
-      summary:
-        "Multi-tenant Amazon EKS, GKE, EKS Blueprints for Terraform, Karpenter scaling, ArgoCD, Argo Rollouts, Jenkins X, Tekton, and zero-trust service mesh patterns."
+      tag: "EKS · GKE · GitOps",
+      boardroom:
+        "Led enterprise container modernization programs for UCLA, Twitter, and Westfield ($32B portfolio) — aligning platform teams on multi-tenant isolation and repeatable delivery.",
+      handsOn:
+        "Authored and maintained the official AWS EKS Blueprints for Terraform workshop (ArgoCD, Argo Rollouts, Karpenter, custom VPC CNI) and migrated 50+ microservices to GKE.",
+      proof: "91 global EKS workshops · 4.7/5 CSAT · 16 contributors in 6 countries"
     },
     {
       id: "exec-gtm",
       label: "Executive Strategy & GTM",
-      shortLabel: "Executive\n& GTM",
-      strategy: 96,
-      handsOn: 88,
-      summary:
-        "Strategic cloud alliances, validated patterns, IDC executive roundtables, partner-led pipeline enablement, and translating complex security & AI architectures into business outcomes."
+      tag: "Boardroom to Field",
+      boardroom:
+        "Founded and ran SharePointAce Consulting Group for a decade; partnered with Big Four teams (EY, PwC) and hyperscaler product leaders to turn technical strategy into revenue programs.",
+      handsOn:
+        "Built field-ready workshops, reference architectures, and live proofs of concept that double as sales-engineering enablement and real customer deployment baselines.",
+      proof: "25+ Fortune 500s advised · +60% IT project success at Plantronics"
     },
     {
       id: "fullstack-eng",
       label: "Full-Stack & App Craft",
-      shortLabel: "Full-Stack\n& App Craft",
-      strategy: 88,
-      handsOn: 92,
-      summary:
-        "Polyglot builder across Python, TypeScript, Node.js, Go, C#/.NET, React, and native iOS — grounded in art-school UX intuition and 34 years of shipping production code."
+      tag: "Polyglot Builder",
+      boardroom:
+        "Served as Interim Director of Engineering (Lifestreams) and startup Co-Founder/CTO (Dsg.nr, Kikibeans, SP.me) — owning architecture, API strategy, and product shipping cadence.",
+      handsOn:
+        "34 years shipping production code across Python, TypeScript, Node.js, Go, C#/.NET, React, and native iOS — including 95% TDD coverage on the Beats Music launch and the open-source MEANS stack.",
+      proof: "Art-school UX eye · Beats Music launch · MEANS open-source stack"
     },
     {
       id: "community",
-      label: "Authorship & Evangelism",
-      shortLabel: "Authorship &\nEvangelism",
-      strategy: 97,
-      handsOn: 95,
-      summary:
-        "4 published technical books, 91+ global hands-on workshops, international keynotes (SF, Lisbon, China, LATAM), and bilingual English/Spanish community leadership."
+      label: "Authorship & Speaking",
+      tag: "Global Field Enablement",
+      boardroom:
+        "Trusted keynote speaker, panel moderator, and Continuous Delivery Foundation (CDF) Ambassador translating complex cloud and AI shifts into clear executive and practitioner narratives.",
+      handsOn:
+        "Authored or contributed to 4 technical books (Apress, Manning, Wrox), grew the Jenkins X newsletter 3x (1K → 3K), and delivered live workshops across North America, Europe, Asia, and LATAM.",
+      proof: "4 published books · 1,900+ LATAM Immersion registrants (4.69 CSAT)"
     }
   ],
 
@@ -432,9 +432,9 @@ window.CAREER_DATA = {
     },
     {
       title: "Social Computing with Microsoft SharePoint 2007",
-      subtitle: "Enterprise Collaboration & Interaction (Wrox)",
+      subtitle: "Enterprise Collaboration & Interaction",
       role: "Contributor",
-      publisher: "Wrox / Wiley",
+      publisher: "Wrox · Wiley",
       cover: null,
       blurb:
         "Early enterprise social collaboration architecture and custom application patterns for enabling organization-wide knowledge sharing.",
@@ -469,12 +469,24 @@ window.CAREER_DATA = {
     }
   ],
 
-  enterprises: [
-    "HashiCorp (IBM)", "Amazon Web Services", "CloudBees", "Microsoft", "EY", "PwC",
-    "Bank of America", "Wells Fargo", "PNC Bank", "Kaiser Permanente", "Centene",
-    "Honeywell", "Cisco", "Walmart.com", "Bacardi", "AMD", "Nikon", "Beats Music",
-    "Twitter / X", "UCLA", "AstraZeneca / ZS Pharma", "Westfield", "Sierra Nevada Corp",
-    "Atlas Air", "Genomic Health", "UCSF Medical Center"
+  enterpriseGroups: [
+    {
+      label: "Hyperscalers & Cloud Platforms",
+      items: ["Amazon Web Services", "Microsoft", "CloudBees", "HashiCorp (IBM)"]
+    },
+    {
+      label: "Global Advisory & Consulting",
+      items: ["EY", "PwC", "SharePointAce Consulting Group"]
+    },
+    {
+      label: "Enterprise & Public-Sector Engagements",
+      items: [
+        "Bank of America", "Wells Fargo", "PNC Bank", "Kaiser Permanente", "Centene",
+        "Honeywell", "Cisco", "Walmart.com", "Bacardi", "AMD", "Nikon", "Beats Music",
+        "Twitter / X", "UCLA", "AstraZeneca / ZS Pharma", "Westfield", "Sierra Nevada Corp",
+        "Atlas Air", "Genomic Health", "UCSF Medical Center"
+      ]
+    }
   ],
 
   personalGallery: [
