@@ -254,10 +254,17 @@
     `;
   }
 
+  function stripHtml(html) {
+    const tmp = document.createElement("div");
+    tmp.innerHTML = html;
+    tmp.querySelectorAll(".sr-only").forEach((el) => el.remove());
+    return (tmp.textContent || "").replace(/\s+/g, " ").trim();
+  }
+
   async function copyBioText(bioKey) {
     const targetKey = bioKey || state.activeBio;
     const bio = data.bios[targetKey];
-    const text = bio.paragraphs.join("\n\n");
+    const text = bio.paragraphs.map(stripHtml).join("\n\n");
 
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
