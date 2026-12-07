@@ -71,7 +71,7 @@ window.CAREER_DATA = {
     builder: {
       label: "Architect & Builder",
       tag: "Principal Architecture · Claude Code · Antigravity · Security",
-      title: "From Art School & UNIX Startups to Principal Multi-Cloud & AI Architecture",
+      title: "From Art School & Dotcom Startups to Custom AI Solutions, Frameworks & Agentic Runtime Security",
       paragraphs: [
         "My path into tech started at the Academy of Art University in San Francisco, not a computer science hall. In the late '90s dot-com boom I taught myself to code and shipped UNIX, Java, and Netscape server-side JavaScript apps before anyone had invented the word 'cloud.'",
         "Thirty-four years later, the stack has evolved, but the habit stuck: I am a hands-on principal architect who still builds what I design. Today I work daily inside Claude Code and Google Antigravity, layering custom harnesses, reusable skills, and specialized agents that carry real engineering work from idea to verified release without skipping the guardrails.",
