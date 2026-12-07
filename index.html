@@ -6,16 +6,18 @@
   <title>Oscar Medina (@DevOpsOscar) — 34-Year Career Bio &amp; Interactive Infographic</title>
   <meta name="description" content="34+ years operating where boardroom strategy meets working code — helping organizations build faster with autonomous AI and lock it down when it matters. Fueled by fast skiing and fast cars." />
 
-  <!-- Open Graph / Social Sharing -->
+  <!-- Open Graph / Social Sharing (absolute HTTPS URLs) -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sharepointoscar.github.io/about-me/" />
   <meta property="og:title" content="Oscar Medina — 34-Year Career Bio &amp; Interactive Infographic" />
   <meta property="og:description" content="Hands-on executive &amp; AI practitioner: custom agent harnesses, skills, and Agentic Runtime Security across AWS, Azure, and GCP — fueled by fast skiing and fast cars." />
-  <meta property="og:image" content="assets/images/oscar-portrait.jpg" />
+  <meta property="og:image" content="https://sharepointoscar.github.io/about-me/assets/images/oscar-portrait.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:creator" content="@DevOpsOscar" />
+  <meta name="twitter:image" content="https://sharepointoscar.github.io/about-me/assets/images/oscar-portrait.jpg" />
 
-  <!-- Inline SVG Favicon (zero 404s) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300b4d8'/%3E%3Cstop offset='100%25' stop-color='%23ff6b35'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23080c14'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23f1f5f9'%3EOM%3C/text%3E%3C/svg%3E" />
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%23fb923c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23f1f5f9'%3EOM%3C/text%3E%3C/svg%3E" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -25,11 +27,10 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- Ambient Background Mesh -->
-  <div class="bg-mesh" aria-hidden="true"></div>
+  <a href="#top" class="skip-link">Skip to main content</a>
 
   <!-- Top Navigation -->
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="brand">
         <span class="brand-dot" aria-hidden="true"></span>
@@ -40,33 +41,52 @@
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#bio">Bio</a>
         <a href="#timeline">34-Year Arc</a>
-        <a href="#mastery">Mastery</a>
+        <a href="#mastery">Dual Altitude</a>
         <a href="#impact">Impact</a>
-        <a href="#publications">Books &amp; OSS</a>
         <a href="#beyond">Beyond Tech</a>
       </nav>
 
       <div class="header-actions">
-        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Dark / Light Theme">
-          <span class="theme-icon" aria-hidden="true">☀</span>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+          <svg class="icon-svg" id="themeIconSvg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
         </button>
-        <button id="printBtn" class="btn btn-sm btn-outline" type="button" title="Print or Save as PDF">
-          <span>Export PDF</span>
+        <button id="printBtn" class="btn btn-sm btn-outline" type="button">Export PDF</button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg class="icon-svg" id="menuIconSvg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
         </button>
       </div>
     </div>
+
+    <!-- Collapsible Mobile Navigation Drawer -->
+    <nav id="mobileNav" class="mobile-nav hidden" aria-label="Mobile navigation">
+      <div class="container mobile-nav-inner">
+        <a href="#bio">Bio</a>
+        <a href="#timeline">34-Year Arc</a>
+        <a href="#mastery">Dual Altitude</a>
+        <a href="#impact">Impact</a>
+        <a href="#publications">Books &amp; OSS</a>
+        <a href="#beyond">Beyond Tech</a>
+        <a href="#notes">Field Notes</a>
+      </div>
+    </nav>
   </header>
 
   <main id="top">
+    <div id="dataErrorBanner" class="container data-error hidden" role="alert"></div>
+
     <!-- HERO SECTION -->
     <section class="hero section">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="helo-pill" title="HELO — the classic SMTP greeting Oscar uses to introduce himself">
-            <span class="mono">HELO</span>
-            <span class="pill-sep">·</span>
+          <div class="helo-pill">
+            <span class="mono">HELO (SMTP)</span>
+            <span class="pill-sep" aria-hidden="true">·</span>
             <span>34+ YEARS IN TECH</span>
-            <span class="pill-sep">·</span>
+            <span class="pill-sep" aria-hidden="true">·</span>
             <span>EN / ES</span>
           </div>
 
@@ -84,22 +104,17 @@
           </div>
 
           <div class="hero-cta">
-            <a href="#timeline" class="btn btn-primary">Explore 34-Year Infographic ↓</a>
+            <a href="#timeline" class="btn btn-primary">Explore 34-Year Arc</a>
             <button id="heroCopyBioBtn" class="btn btn-secondary" type="button">Copy Speaker Bio</button>
-            <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
-            <a href="https://github.com/sharepointoscar" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
           </div>
         </div>
 
         <div class="hero-visual">
           <div class="portrait-card">
-            <div class="portrait-ring">
+            <div class="portrait-frame">
               <img src="assets/images/oscar-portrait.jpg" alt="Oscar Medina on the ski lift in a KASK visor helmet" class="portrait-img" />
             </div>
-            <div class="portrait-terminal">
-              <div class="term-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
-              </div>
+            <div class="portrait-terminal" aria-label="Profile command summary">
               <code class="mono"><span class="term-prompt">$</span> whoami</code>
               <code class="mono term-out">oscar.medina <span class="term-dim"># Hands-On Exec · AI Builder</span></code>
               <code class="mono"><span class="term-prompt">$</span> stack --2026</code>
@@ -107,10 +122,11 @@
               <code class="mono"><span class="term-prompt">$</span> fuel</code>
               <code class="mono term-out">Fast skiing · Fast cars · Zero shortcuts</code>
             </div>
-            <div class="portrait-links">
-              <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer">Credly Badges ↗</a>
-              <a href="https://www.devopsoscar.dev" target="_blank" rel="noopener noreferrer">devopsoscar.dev ↗</a>
-              <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">@DevOpsOscar ↗</a>
+            <div class="portrait-links" aria-label="External profiles">
+              <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/sharepointoscar" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer">Credly</a>
+              <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">@DevOpsOscar</a>
             </div>
           </div>
         </div>
@@ -122,23 +138,20 @@
       </div>
     </section>
 
-    <!-- BIO STUDIO SECTION -->
-    <section id="bio" class="section">
+    <!-- BIO STUDIO SECTION (Editorial Band) -->
+    <section id="bio" class="section section-band">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow mono">01 // ABOUT ME</span>
           <h2>One Career, Four Lenses</h2>
           <p class="section-sub">Pick the version that fits the room — crisp executive brief, hands-on builder story, conference intro, or LinkedIn.</p>
         </div>
 
-        <div class="bio-studio card">
+        <div class="bio-studio">
           <div class="bio-toolbar">
             <div class="bio-tabs" id="bioTabs" role="tablist" aria-label="Bio perspectives"></div>
-            <button id="copyBioBtn" class="btn btn-sm btn-outline" type="button">
-              <span id="copyBioLabel">Copy Active Bio</span>
-            </button>
+            <button id="copyBioBtn" class="btn btn-sm btn-outline" type="button">Copy Active Bio</button>
           </div>
-          <div class="bio-body" id="bioBody" role="tabpanel"></div>
+          <div class="bio-body" id="bioBody" role="tabpanel" tabindex="0"></div>
         </div>
       </div>
     </section>
@@ -147,51 +160,45 @@
     <section id="timeline" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow mono">02 // INTERACTIVE INFOGRAPHIC · 1992 — 2026</span>
-          <h2>The 34-Year Career Arc</h2>
-          <p class="section-sub">Click any milestone along the arc to explore each chapter — from San Francisco art school and dot-com UNIX startups to hyperscaler cloud architecture and Agentic AI security.</p>
+          <h2>The 34-Year Career Arc (1992–2026)</h2>
+          <p class="section-sub">Select any chapter along the trajectory — from San Francisco art school and dot-com UNIX startups to hyperscaler architecture and Agentic AI security.</p>
         </div>
 
-        <div class="infographic-shell card">
+        <div class="infographic-shell surface">
           <!-- Era Filter Pills -->
           <div class="era-pills" id="eraPills" role="tablist" aria-label="Career eras"></div>
 
           <!-- Interactive SVG Career Trajectory -->
-          <div class="svg-stage" aria-label="Interactive 34-year career trajectory diagram">
-            <svg id="careerArcSvg" viewBox="0 0 1020 300" role="img" aria-labelledby="arcTitle">
-              <title id="arcTitle">Oscar Medina 34-Year Career Trajectory (1992–2026)</title>
-              <defs>
-                <linearGradient id="arcGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#f4c95d" />
-                  <stop offset="22%" stop-color="#ff8c42" />
-                  <stop offset="45%" stop-color="#00b4d8" />
-                  <stop offset="65%" stop-color="#38d9a9" />
-                  <stop offset="82%" stop-color="#ff9f1c" />
-                  <stop offset="100%" stop-color="#7c5cff" />
-                </linearGradient>
-                <linearGradient id="arcAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#00b4d8" stop-opacity="0.22" />
-                  <stop offset="100%" stop-color="#00b4d8" stop-opacity="0.0" />
-                </linearGradient>
-                <filter id="nodeGlow" x="-60%" y="-60%" width="220%" height="220%">
-                  <feGaussianBlur stdDeviation="5" result="blur" />
-                  <feMerge>
-                    <feMergeNode in="blur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
-              <!-- Rendered dynamically by js/app.js -->
-            </svg>
+          <div class="svg-stage-wrap">
+            <div class="svg-stage" id="svgStage" aria-label="Interactive 34-year career trajectory diagram">
+              <svg id="careerArcSvg" viewBox="0 0 1020 305" role="img" aria-labelledby="arcTitle">
+                <title id="arcTitle">Oscar Medina 34-Year Career Trajectory (1992–2026)</title>
+                <defs>
+                  <linearGradient id="arcGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="var(--gold)" />
+                    <stop offset="22%" stop-color="var(--orange)" />
+                    <stop offset="45%" stop-color="var(--cyan)" />
+                    <stop offset="65%" stop-color="var(--emerald)" />
+                    <stop offset="82%" stop-color="var(--orange)" />
+                    <stop offset="100%" stop-color="var(--violet)" />
+                  </linearGradient>
+                  <linearGradient id="arcAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="var(--cyan)" stop-opacity="0.16" />
+                    <stop offset="100%" stop-color="var(--cyan)" stop-opacity="0.0" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <p class="scroll-hint mono" aria-hidden="true">Scroll timeline horizontally →</p>
           </div>
 
           <!-- Active Era Inspector -->
-          <div class="era-inspector" id="eraInspector"></div>
+          <div class="era-inspector" id="eraInspector" role="tabpanel" tabindex="0"></div>
 
           <!-- Prev / Next & Full View Controls -->
           <div class="era-nav">
             <button id="prevEraBtn" class="btn btn-sm btn-ghost" type="button">← Previous Era</button>
-            <button id="toggleAllErasBtn" class="btn btn-sm btn-outline" type="button">Show All 6 Eras Stacked</button>
+            <button id="toggleAllErasBtn" class="btn btn-sm btn-outline" type="button" aria-expanded="false">Show All 6 Eras Stacked</button>
             <button id="nextEraBtn" class="btn btn-sm btn-ghost" type="button">Next Era →</button>
           </div>
 
@@ -201,47 +208,35 @@
       </div>
     </section>
 
-    <!-- DUAL-ALTITUDE MASTERY RADAR & RECOGNITION -->
-    <section id="mastery" class="section">
+    <!-- DUAL-ALTITUDE PROOF: BOARDROOM → WORKING CODE -->
+    <section id="mastery" class="section section-band">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow mono">03 // DUAL-ALTITUDE MASTERY</span>
-          <h2>Boardroom Strategy Meets Hands-On Code</h2>
-          <p class="section-sub">Most careers force a choice between executive strategy and deep engineering. Select any capability axis to inspect how both altitudes reinforce each other.</p>
+          <h2>Boardroom Strategy to Working Code</h2>
+          <p class="section-sub">No self-graded percentages — select any capability to compare executive strategy side-by-side with concrete hands-on proof.</p>
         </div>
 
         <div class="mastery-grid">
-          <!-- Interactive Radar Infographic -->
-          <div class="card radar-card">
-            <div class="radar-legend">
-              <span class="legend-item"><i class="swatch swatch-strategy"></i>Executive Strategy &amp; GTM</span>
-              <span class="legend-item"><i class="swatch swatch-handson"></i>Hands-On Architecture &amp; Code</span>
-            </div>
-            <svg id="masteryRadarSvg" viewBox="0 0 460 400" role="img" aria-label="6-Pillar Dual-Altitude Mastery Radar Chart"></svg>
+          <!-- Interactive Pillar Selector + Dual-Altitude Proof Panel -->
+          <div class="surface proof-studio">
+            <div class="pillar-list" id="pillarList" role="tablist" aria-label="Capability pillars"></div>
+            <div class="pillar-detail" id="pillarDetail" role="tabpanel" tabindex="0"></div>
           </div>
 
-          <!-- Pillar Detail + Ambassador Certificate -->
-          <div class="mastery-side">
-            <div class="card pillar-list-card">
-              <div class="pillar-list" id="pillarList"></div>
-              <div class="pillar-detail" id="pillarDetail"></div>
-            </div>
-
-            <div class="card cert-card">
-              <div class="cert-copy">
-                <span class="eyebrow mono">VERIFIED RECOGNITION &amp; CREDENTIALS</span>
-                <h3>HashiCorp AWS ISV Ambassador #047</h3>
-                <p>Certified by <strong>HashiCorp</strong> — alongside <strong>AWS Certified AI Practitioner</strong> and <strong>Continuous Delivery Foundation (CDF) Ambassador</strong>.</p>
-                <div class="cred-pills" id="credPills"></div>
-                <div class="cert-actions">
-                  <button type="button" class="btn btn-sm btn-outline" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 (Apr 28, 2023)">View Certificate</button>
-                  <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Credly Profile ↗</a>
-                </div>
+          <!-- Verified Recognition & Credentials -->
+          <div class="surface cert-card">
+            <div class="cert-copy">
+              <h3>Verified Recognition &amp; Credentials</h3>
+              <p>Awarded <strong>HashiCorp AWS ISV Ambassador Certificate #047</strong> by HashiCorp — alongside <strong>AWS Certified AI Practitioner</strong> and <strong>Continuous Delivery Foundation (CDF) Ambassador</strong>.</p>
+              <div class="cred-pills" id="credPills"></div>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 (Apr 28, 2023)">View Certificate</button>
+                <a href="https://www.credly.com/users/devopsoscar" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Credly Profile</a>
               </div>
-              <button type="button" class="cert-thumb-btn" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 (Apr 28, 2023)" aria-label="Inspect HashiCorp AWS ISV Ambassador Certificate">
-                <img src="assets/images/hashicorp-ambassador.jpg" alt="HashiCorp AWS ISV Ambassador Certificate #047" loading="lazy" />
-              </button>
             </div>
+            <button type="button" class="cert-thumb-btn" data-lightbox="assets/images/hashicorp-ambassador.jpg" data-caption="HashiCorp AWS ISV Ambassador Certificate #047 (Apr 28, 2023)" aria-label="Inspect HashiCorp AWS ISV Ambassador Certificate">
+              <img src="assets/images/hashicorp-ambassador.jpg" alt="HashiCorp AWS ISV Ambassador Certificate #047" loading="lazy" />
+            </button>
           </div>
         </div>
       </div>
@@ -251,67 +246,62 @@
     <section id="impact" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow mono">04 // PROOF OF IMPACT</span>
           <h2>Signature Accomplishments &amp; Public Work</h2>
-          <p class="section-sub">Filter by focus area to explore workshops, validated patterns, open-source contributions, talks, and enterprise transformations.</p>
+          <p class="section-sub">Filter by focus area to explore agentic harnesses, workshops, validated designs, talks, and enterprise transformations.</p>
         </div>
 
-        <div class="filter-bar" id="impactFilters" role="tablist" aria-label="Filter accomplishments">
-          <button class="filter-pill active" data-filter="all" type="button">All Highlights</button>
-          <button class="filter-pill" data-filter="agentic" type="button">Agentic AI &amp; Security</button>
-          <button class="filter-pill" data-filter="cloud" type="button">Cloud &amp; IaC</button>
-          <button class="filter-pill" data-filter="community" type="button">Open Source &amp; Speaking</button>
-          <button class="filter-pill" data-filter="enterprise" type="button">Enterprise Scale</button>
+        <div class="filter-bar" id="impactFilters" role="group" aria-label="Filter accomplishments">
+          <button class="filter-pill active" data-filter="all" type="button" aria-pressed="true">All Highlights</button>
+          <button class="filter-pill" data-filter="agentic" type="button" aria-pressed="false">Agentic AI &amp; Security</button>
+          <button class="filter-pill" data-filter="cloud" type="button" aria-pressed="false">Cloud &amp; IaC</button>
+          <button class="filter-pill" data-filter="community" type="button" aria-pressed="false">Open Source &amp; Speaking</button>
+          <button class="filter-pill" data-filter="enterprise" type="button" aria-pressed="false">Enterprise Scale</button>
         </div>
+        <p class="sr-only" id="impactStatus" aria-live="polite"></p>
 
         <div class="impact-grid" id="impactGrid"></div>
       </div>
     </section>
 
     <!-- PUBLICATIONS & OPEN SOURCE -->
-    <section id="publications" class="section">
+    <section id="publications" class="section section-band">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow mono">05 // AUTHORSHIP &amp; OPEN SOURCE</span>
-          <h2>Published Books &amp; Code Contributions</h2>
+          <h2>Published Books &amp; Open Source</h2>
           <p class="section-sub">Sharing practical, battle-tested blueprints in print and in public repositories.</p>
         </div>
 
         <div class="books-grid" id="booksGrid"></div>
 
         <div class="oss-block">
-          <h3 class="sub-heading">Selected Open-Source Projects &amp; Contributions</h3>
+          <h3 class="sub-heading">Selected Open-Source Projects &amp; Product Influence</h3>
           <div class="oss-grid" id="ossGrid"></div>
         </div>
       </div>
     </section>
 
     <!-- ENTERPRISE FOOTPRINT -->
-    <section class="section section-compact">
+    <section id="footprint" class="section section-compact">
       <div class="container">
-        <div class="card footprint-card">
-          <div class="footprint-head">
-            <span class="eyebrow mono">06 // ENTERPRISE FOOTPRINT</span>
-            <h3>Organizations Led, Built &amp; Advised Across 34 Years</h3>
-          </div>
-          <div class="enterprise-tags" id="enterpriseTags"></div>
+        <div class="section-header">
+          <h2>Enterprise Footprint Across 34 Years</h2>
+          <p class="section-sub">Platforms, advisory firms, and global enterprises where Oscar has built, led, or advised.</p>
         </div>
+        <div class="enterprise-groups" id="enterpriseGroups"></div>
       </div>
     </section>
 
     <!-- BEYOND THE TERMINAL -->
-    <section id="beyond" class="section">
+    <section id="beyond" class="section section-band">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow mono">07 // BEYOND THE TERMINAL</span>
           <h2>Fueled by Fast Skiing &amp; Fast Cars</h2>
-          <p class="section-sub">Winters chasing steep Sierra lines, summers on the lake, and a lifelong weak spot for gated manuals and motorsport heritage. Click any photo to expand.</p>
+          <p class="section-sub">Winters chasing steep Sierra lines, summers on the lake, and a lifelong weak spot for gated manuals and motorsport heritage. Select any photo to inspect full-size.</p>
         </div>
 
         <!-- FEATURED TELEMETRY POSTER: FASTEST LAPS -->
-        <div class="card telemetry-feature">
+        <div class="surface telemetry-feature">
           <div class="telemetry-copy">
-            <span class="eyebrow mono">TELEMETRY · ALPINE MEADOWS · FAST SKIING · FAST CARS</span>
             <h3>Fastest Laps — Two Seasons, Two Lines</h3>
             <p class="telemetry-lead">Same summit, same base, two seasons apart, two different lines. <strong>2023 wins on the clock (2:01). 2024 wins the drag race (28.8 s @ 65 mph).</strong> Paired with the other fast machine: the gated-manual Audi R8.</p>
             <div class="telemetry-stats">
@@ -328,7 +318,7 @@
                 <span class="t-lbl">2024 Quarter Mile @ 65 mph</span>
               </div>
             </div>
-            <button type="button" class="btn btn-sm btn-secondary" data-lightbox="assets/images/fastest-laps.jpg" data-caption="Fastest Laps — Alpine Meadows 2023 vs. 2024 GPS telemetry &amp; Audi R8 gated manual">Inspect Full Telemetry Poster ↗</button>
+            <button type="button" class="btn btn-sm btn-secondary" data-lightbox="assets/images/fastest-laps.jpg" data-caption="Fastest Laps — Alpine Meadows 2023 vs. 2024 GPS telemetry &amp; Audi R8 gated manual">Inspect Full Telemetry Poster</button>
           </div>
           <button type="button" class="telemetry-poster-btn" data-lightbox="assets/images/fastest-laps.jpg" data-caption="Fastest Laps — Alpine Meadows 2023 vs. 2024 GPS telemetry &amp; Audi R8 gated manual" aria-label="Open full-size Fastest Laps telemetry poster">
             <img src="assets/images/fastest-laps.jpg" alt="Fastest Laps — Alpine Meadows 2023 vs 2024 GPS ski telemetry and Audi R8 gated manual" loading="lazy" />
@@ -337,36 +327,51 @@
 
         <div class="gallery-grid" id="personalGallery"></div>
 
-        <div class="card family-strip">
+        <div class="surface family-strip">
           <div class="family-copy">
-            <span class="eyebrow mono">HOME CREW</span>
+            <h3>Home Crew</h3>
             <p>Married to a scientist (met at a salsa club!), proud dad of a college daughter, and co-captain to our puppy <strong>Ginger</strong>.</p>
           </div>
-          <button type="button" class="btn btn-sm btn-outline" data-lightbox="assets/images/ginger-tahoe.jpg" data-caption="Ginger keeping watch on Lake Tahoe">Meet Ginger ↗</button>
+          <button type="button" class="btn btn-sm btn-outline" data-lightbox="assets/images/ginger-tahoe.jpg" data-caption="Ginger keeping watch on Lake Tahoe">Meet Ginger</button>
         </div>
+      </div>
+    </section>
 
-        <!-- CURATED LINKEDIN & X FIELD NOTES -->
-        <div class="notes-block">
-          <div class="notes-header">
-            <div>
-              <span class="eyebrow mono">08 // FIELD NOTES &amp; MEMORABLE POSTS</span>
-              <h3 class="sub-heading">In Oscar's Own Words — LinkedIn &amp; @DevOpsOscar</h3>
-            </div>
-            <div class="filter-bar notes-filters" id="notesFilters" role="tablist" aria-label="Filter field notes">
-              <button class="filter-pill active" data-note-filter="all" type="button">All Moments</button>
-              <button class="filter-pill" data-note-filter="linkedin" type="button">LinkedIn · Agentic AI</button>
-              <button class="filter-pill" data-note-filter="skiing" type="button">X · Skiing &amp; Tahoe</button>
-              <button class="filter-pill" data-note-filter="exotics" type="button">X · Exotic Cars</button>
-            </div>
+    <!-- CURATED LINKEDIN & X FIELD NOTES (Promoted to its own top-level section) -->
+    <section id="notes" class="section">
+      <div class="container">
+        <div class="notes-header">
+          <div class="section-header notes-title-block">
+            <h2>Field Notes &amp; Memorable Posts</h2>
+            <p class="section-sub">Curated moments in Oscar's own words across LinkedIn and @DevOpsOscar.</p>
           </div>
-          <div class="notes-grid" id="notesGrid"></div>
+          <div class="filter-bar notes-filters" id="notesFilters" role="group" aria-label="Filter field notes">
+            <button class="filter-pill active" data-note-filter="all" type="button" aria-pressed="true">All Moments</button>
+            <button class="filter-pill" data-note-filter="linkedin" type="button" aria-pressed="false">LinkedIn · Agentic AI</button>
+            <button class="filter-pill" data-note-filter="skiing" type="button" aria-pressed="false">X · Skiing &amp; Tahoe</button>
+            <button class="filter-pill" data-note-filter="exotics" type="button" aria-pressed="false">X · Exotic Cars</button>
+          </div>
+        </div>
+        <p class="sr-only" id="notesStatus" aria-live="polite"></p>
+        <div class="notes-grid" id="notesGrid"></div>
+
+        <!-- CLOSING CTA BAND -->
+        <div class="closing-cta surface">
+          <div class="closing-copy">
+            <h3>Working on something ambitious?</h3>
+            <p>Whether it's an executive advisory conversation, a conference keynote, or a new project team intro — reach out directly or grab a ready-to-paste bio.</p>
+          </div>
+          <div class="closing-actions">
+            <a href="https://www.linkedin.com/in/oscarmedina/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Connect on LinkedIn</a>
+            <button id="closingCopyBioBtn" class="btn btn-outline" type="button">Copy Speaker Bio</button>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <!-- FOOTER -->
-  <footer class="site-footer">
+  <footer class="site-footer" id="siteFooter">
     <div class="container footer-inner">
       <div class="footer-left">
         <code class="mono footer-cmd">bash$ whoami &amp;&amp; echo "Let's build something resilient."</code>
@@ -383,10 +388,15 @@
   </footer>
 
   <!-- Lightbox Modal -->
-  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">✕</button>
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image preview">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
     <figure class="lightbox-figure">
-      <img id="lightboxImg" src="" alt="" />
+      <img id="lightboxImg" alt="" />
       <figcaption id="lightboxCaption"></figcaption>
     </figure>
   </div>
