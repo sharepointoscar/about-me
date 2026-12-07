@@ -138,7 +138,7 @@ window.CAREER_DATA = {
       ],
       highlights: [
         "Engineered an early Credit Karma–style consumer credit-reporting e-commerce and B2B affiliate platform at QSpace.com using UNIX, Java, XSL/XML, and Netscape Enterprise Server server-side JavaScript.",
-        "Built secure publishing extranets and CMS personalization at Securant Technologies — the SSO encryption pioneer that advised the producers of Swordfish and was acquired by RSA Security."
+        "Built secure publishing extranets and a marketing-driven CMS with personalization at Securant Technologies — the SSO encryption pioneer that advised the producers of Swordfish and was acquired by RSA Security."
       ],
       stack: ["UNIX", "Java", "Server-Side JS", "XML / XSL", "SSO & Identity", "CMS"]
     },
