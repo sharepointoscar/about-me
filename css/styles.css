@@ -22,8 +22,8 @@
   --orange-soft: rgba(251, 146, 60, 0.15);
   --gold: #fbbf24;
   --gold-soft: rgba(251, 191, 36, 0.14);
-  --violet: #a78bfa;
-  --violet-soft: rgba(167, 139, 250, 0.15);
+  --violet: #c4b5fd;
+  --violet-soft: rgba(196, 181, 253, 0.14);
   --emerald: #34d399;
   --emerald-soft: rgba(52, 211, 153, 0.14);
 
@@ -93,6 +93,7 @@
 html {
   scroll-behavior: smooth;
   scrollbar-color: var(--border-strong) var(--bg);
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -112,6 +113,12 @@ body {
 
 a {
   text-underline-offset: 3px;
+}
+
+a[target="_blank"]:not(.oss-card):not(.note-card)::after {
+  content: " ↗";
+  font-size: 0.85em;
+  opacity: 0.78;
 }
 
 /* Accessible focus indicators */
@@ -352,6 +359,12 @@ a {
 
 .btn-secondary:hover {
   background: color-mix(in srgb, var(--orange) 20%, transparent);
+}
+
+[data-theme="light"] .btn-secondary:hover {
+  background: var(--orange);
+  color: #ffffff;
+  border-color: var(--orange);
 }
 
 .btn-outline {
@@ -1867,6 +1880,19 @@ h2 {
   .toast { left: 16px; right: 16px; text-align: center; }
 }
 
+.print-only {
+  display: none;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  padding: 28px;
+  text-align: center;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+}
+
 @media (pointer: coarse) {
   .btn-sm, .tab-btn, .era-pill, .filter-pill, .icon-btn {
     min-height: 44px;
@@ -1874,7 +1900,10 @@ h2 {
   .icon-btn {
     min-width: 44px;
   }
-  .portrait-links a {
+  .portrait-links a,
+  .footer-links a,
+  .impact-link,
+  .brand {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
@@ -1913,14 +1942,22 @@ h2 {
     --shadow: none;
   }
 
-  .site-header, .skip-link, .header-actions, .hero-cta, .bio-toolbar button,
-  .era-nav, .filter-bar, .scroll-hint, .closing-cta, .lightbox, .toast,
-  #eraInspector {
+  .site-header, .skip-link, .header-actions, .hero-cta, .bio-toolbar,
+  .era-pills, .era-nav, .pillar-list, .cert-actions, .telemetry-copy .btn,
+  .family-strip .btn, .filter-bar, .scroll-hint, .closing-cta, .lightbox,
+  .toast, #eraInspector, #pillarDetail {
     display: none !important;
   }
 
-  .all-eras-grid {
+  .all-eras-grid,
+  .print-only {
     display: grid !important;
+  }
+
+  .all-pillars-print {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-top: 8px;
   }
 
   .hero-accent {
