@@ -33,6 +33,15 @@
     try { window.localStorage.setItem(key, val); } catch { /* ignore in restricted contexts */ }
   }
 
+  /* ---------- Privacy-Friendly Analytics Events (GoatCounter) ---------- */
+  function trackEvent(path, title) {
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path, title, event: true });
+      }
+    } catch { /* ignore if blocked or unavailable */ }
+  }
+
   /* ---------- Toast ---------- */
   let toastTimer = null;
   function showToast(msg) {
@@ -70,6 +79,7 @@
       const next = current === "dark" ? "light" : "dark";
       applyTheme(next);
       writeStorage("om-theme", next);
+      trackEvent(`theme-toggle/${next}`, `Theme: ${next}`);
     });
   }
 
@@ -221,12 +231,14 @@
       state.activeBio = btn.dataset.bio;
       updateBioStudio();
       syncUrlState();
+      trackEvent(`bio-tab/${state.activeBio}`, `Bio Tab: ${data.bios[state.activeBio].label}`);
     });
 
     bindTablistKeys(tabsEl, ".tab-btn", (idx) => {
       state.activeBio = keys[idx];
       updateBioStudio();
       syncUrlState();
+      trackEvent(`bio-tab/${state.activeBio}`, `Bio Tab: ${data.bios[state.activeBio].label}`);
     });
 
     updateBioStudio();
@@ -392,6 +404,8 @@
     state.activeEraIndex = idx;
     updateCareerArc(smoothScroll);
     syncUrlState();
+    const era = data.eras[idx];
+    if (era) trackEvent(`era-select/${era.id}`, `Era: ${era.years} ${era.shortLabel}`);
   }
 
   function updateCareerArc(smoothScroll) {
@@ -495,11 +509,15 @@
       if (!btn) return;
       state.activePillarIndex = Number(btn.dataset.pillarIdx);
       updateMastery();
+      const pillar = data.masteryPillars[state.activePillarIndex];
+      if (pillar) trackEvent(`pillar-select/${pillar.id}`, `Pillar: ${pillar.label}`);
     });
 
     bindTablistKeys(listEl, ".pillar-btn", (idx) => {
       state.activePillarIndex = idx;
       updateMastery();
+      const pillar = data.masteryPillars[state.activePillarIndex];
+      if (pillar) trackEvent(`pillar-select/${pillar.id}`, `Pillar: ${pillar.label}`);
     });
 
     // Populate complete print-only Dual-Altitude summary so PDF export never drops pillars
@@ -607,6 +625,7 @@
         state.activeImpactFilter = f;
         updateFilterButtons("#impactFilters", "filter", f);
         renderImpact();
+        trackEvent(`impact-filter/${f}`, `Impact Filter: ${f}`);
       });
     });
   }
@@ -795,10 +814,22 @@
 
   /* ---------- Global Controls ---------- */
   function initControls() {
-    $("#copyBioBtn")?.addEventListener("click", () => copyBioText(state.activeBio));
-    $("#heroCopyBioBtn")?.addEventListener("click", () => copyBioText("speaker"));
-    $("#closingCopyBioBtn")?.addEventListener("click", () => copyBioText("speaker"));
-    $("#printBtn")?.addEventListener("click", () => window.print());
+    $("#copyBioBtn")?.addEventListener("click", () => {
+      trackEvent(`copy-bio/${state.activeBio}`, `Copy Bio: ${state.activeBio}`);
+      copyBioText(state.activeBio);
+    });
+    $("#heroCopyBioBtn")?.addEventListener("click", () => {
+      trackEvent("copy-bio/hero-speaker", "Copy Speaker Bio (Hero)");
+      copyBioText("speaker");
+    });
+    $("#closingCopyBioBtn")?.addEventListener("click", () => {
+      trackEvent("copy-bio/closing-speaker", "Copy Speaker Bio (Footer)");
+      copyBioText("speaker");
+    });
+    $("#printBtn")?.addEventListener("click", () => {
+      trackEvent("export-pdf", "Export PDF");
+      window.print();
+    });
 
     $("#prevEraBtn")?.addEventListener("click", () => {
       if (state.activeEraIndex > 0) selectEra(state.activeEraIndex - 1, true);
