@@ -743,6 +743,16 @@ h2 {
   margin-bottom: 0;
 }
 
+.bio-body a {
+  color: var(--cyan);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.bio-body a:hover {
+  color: var(--orange);
+}
+
 /* Interactive 34-Year Infographic */
 .infographic-shell {
   padding: 28px;
